@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experimental Music Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f5f5f5; color: #222; }
+  #map { width: 100%; height: calc(100vh - 60px); }
+  #controls {
+    height: 60px; display: flex; align-items: center; gap: 10px;
+    padding: 0 16px; background: #fff; border-bottom: 1px solid #ddd;
+    flex-wrap: nowrap; overflow-x: auto;
+  }
+  #controls h1 { font-size: 15px; font-weight: 700; color: #e94560; margin-right: 12px; white-space: nowrap; }
+  .sep { width: 1px; height: 28px; background: #ddd; flex-shrink: 0; }
+  #controls button, #controls input[type=date] {
+    padding: 5px 12px; border: 1px solid #ccc; border-radius: 4px;
+    background: #fff; color: #333; cursor: pointer; font-size: 12px; white-space: nowrap;
+  }
+  #controls button:hover { background: #f0f0f0; }
+  #controls button.active { background: #e94560; color: #fff; border-color: #e94560; font-weight: bold; }
+  #controls button.toggle-on { background: #7c3aed; color: #fff; border-color: #7c3aed; font-weight: bold; }
+  #controls input[type=date] { }
+  #count { margin-left: auto; font-size: 12px; color: #888; white-space: nowrap; }
+  #legend {
+    display: flex; align-items: center; gap: 5px; font-size: 11px; color: #888; white-space: nowrap;
+  }
+  #legend .bar {
+    width: 80px; height: 8px; border-radius: 4px;
+    background: linear-gradient(to right, rgb(255,200,0), rgb(0,180,50));
+  }
+  .leaflet-popup-content-wrapper { background: #fff; color: #222; border-radius: 8px; box-shadow: 0 3px 14px rgba(0,0,0,0.2); }
+  .leaflet-popup-tip { background: #fff; }
+  .leaflet-popup-content { font-size: 13px; line-height: 1.5; }
+  .leaflet-popup-content .venue { font-size: 15px; font-weight: bold; color: #e94560; }
+  .leaflet-popup-content .venue.resource { color: #7c3aed; }
+  .leaflet-popup-content .res-category { font-size: 11px; color: #7c3aed; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+  .leaflet-popup-content .res-link { display: inline-block; margin-top: 6px; color: #7c3aed; text-decoration: none; font-size: 12px; }
+  .leaflet-popup-content .res-link:hover { text-decoration: underline; }
+  .leaflet-popup-content .datetime { color: #666; margin: 4px 0; }
+  .leaflet-popup-content .desc { max-height: 200px; overflow-y: auto; white-space: pre-wrap; margin-top: 6px; color: #444; }
+  .marker-cluster-small, .marker-cluster-medium, .marker-cluster-large {
+    background: rgba(233,69,96,0.2) !important;
+  }
+  .marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div {
+    background: #e94560 !important; color: #fff !important;
+  }
+</style>
+</head>
+<body>
+<div id="controls">
+  <h1>🎵 Experimental Music Map</h1>
+  <button id="btn-berlin" class="active" onclick="switchCity('berlin')">Berlin</button>
+  <button id="btn-paris" onclick="switchCity('paris')">Paris</button>
+  <div class="sep"></div>
+  <div style="display:flex;align-items:center;gap:8px;">
+    <span style="font-size:11px;color:#666;">Today</span>
+    <input type="range" id="date-slider" min="0" max="14" value="14" 
+           style="width:120px;" onchange="filterByDays(this.value)">
+    <span style="font-size:11px;color:#666;">2 weeks</span>
+    <span id="slider-label" style="font-size:11px;color:#888;margin-left:4px;">14 days</span>
+  </div>
+  <input type="date" id="date-pick" onchange="filterDate(this.value)" style="display:none;">
+  <div class="sep"></div>
+  <button id="btn-resources" onclick="toggleResources()">🔮 Venues & Resources</button>
+  <div class="sep"></div>
+  <div id="legend"><span>Soonest</span><div class="bar"></div><span>Latest</span></div>
+  <span id="count"></span>
+</div>
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script>
+const CITIES = {
+  berlin: { lat: 52.52, lng: 13.405, zoom: 12, file: 'events.json' },
+  paris:  { lat: 48.8566, lng: 2.3522, zoom: 12, file: 'events_paris.json' }
+};
+
+let currentCity = 'berlin';
+let allEvents = [];
+let activeFilter = 'days';
+let activeDateVal = '';
+let activeDays = 14;
+
+const map = L.map('map').setView([CITIES.berlin.lat, CITIES.berlin.lng], 12);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
+  maxZoom: 19
+}).addTo(map);
+
+let resourcesLayer = L.layerGroup();
+let resourcesVisible = false;
+let resourcesData = [];
+
+let markers = L.markerClusterGroup({
+  maxClusterRadius: 5,
+  spiderfyOnMaxZoom: true,
+  disableClusteringAtZoom: 16
+});
+map.addLayer(markers);
+
+// t: 0 = soonest (yellow), 1 = furthest (green)
+function gradientColor(t) {
+  const c = Math.max(0, Math.min(1, t));
+  const r = Math.round(255 * (1 - c));
+  const g = Math.round(150 + 30 * c);
+  const b = Math.round(20 * c);
+  return `rgb(${r},${g},${b})`;
+}
+
+function makeIcon(color, genre) {
+  const label = genre || '';
+  return L.divIcon({
+    className: '',
+    html: `<div style="position:relative;display:flex;align-items:center;gap:4px;">
+      <div style="width:12px;height:12px;min-width:12px;background:${color};border:2px solid #fff;border-radius:50%;box-shadow:0 0 4px rgba(0,0,0,0.3);"></div>
+      <span style="font-size:9px;color:#333;white-space:nowrap;text-shadow:0 0 2px #fff,0 0 4px #fff,0 0 6px #fff;font-weight:600;font-family:system-ui;pointer-events:none;">${label}</span>
+    </div>`,
+    iconSize: [80, 14], iconAnchor: [6, 7], popupAnchor: [0, -8]
+  });
+}
+
+function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+function translateBasicFrench(text) {
+  if (!text || currentCity !== 'paris') return text;
+  
+  const translations = {
+    'avec': 'with', 'dans': 'in', 'pour': 'for', 'sur': 'on', 'par': 'by',
+    'de': 'of', 'du': 'of the', 'des': 'of the', 'le': 'the', 'la': 'the', 'les': 'the',
+    'un': 'a', 'une': 'a', 'et': 'and', 'ou': 'or', 'mais': 'but',
+    'concert': 'concert', 'musique': 'music', 'piano': 'piano', 'guitare': 'guitar',
+    'batterie': 'drums', 'voix': 'voice', 'improvisation': 'improvisation',
+    'expérimental': 'experimental', 'jazz': 'jazz', 'électronique': 'electronic',
+    'gratuit': 'free', 'entrée': 'entry', 'prix': 'price', 'réservation': 'reservation',
+    'salle': 'hall', 'théâtre': 'theater', 'église': 'church', 'centre': 'center',
+    'samedi': 'Saturday', 'dimanche': 'Sunday', 'lundi': 'Monday', 'mardi': 'Tuesday',
+    'mercredi': 'Wednesday', 'jeudi': 'Thursday', 'vendredi': 'Friday'
+  };
+  
+  let translated = text;
+  Object.entries(translations).forEach(([fr, en]) => {
+    const regex = new RegExp('\\b' + fr + '\\b', 'gi');
+    translated = translated.replace(regex, en);
+  });
+  
+  return translated;
+}
+
+function extractImageFromDesc(desc) {
+  if (!desc) return null;
+  // Look for image URLs in description
+  const imgMatch = desc.match(/(https?:\/\/[^\s]+\.(?:jpg|jpeg|png|gif|webp))/i);
+  return imgMatch ? imgMatch[1] : null;
+}
+
+function makePopup(e) {
+  const imgUrl = extractImageFromDesc(e.description);
+  const imgHtml = imgUrl ? `<img src="${imgUrl}" style="max-width:200px;max-height:120px;object-fit:cover;border-radius:4px;margin:8px 0;" onerror="this.style.display='none'">` : '';
+  
+  const translatedDesc = translateBasicFrench(e.description || '');
+  const translatedVenue = translateBasicFrench(e.venue || '');
+  
+  return `<div class="venue">${esc(translatedVenue)}</div>
+<div class="datetime">${esc(e.day)} ${esc(e.date)} · ${esc(e.time)}${e.genre ? ' · <span style="color:#e94560">'+esc(e.genre)+'</span>' : ''}</div>
+<div style="color:#888;font-size:12px">${esc(e.address)}</div>
+${imgHtml}
+<div class="desc">${esc(translatedDesc)}</div>`;
+}
+
+function showEvents(events) {
+  markers.clearLayers();
+  const sortedDates = events.filter(e => e.date && e.lat && e.lng).map(e => e.date).sort();
+  const dateRank = {};
+  sortedDates.forEach((d, i) => { if (!(d in dateRank)) dateRank[d] = i; });
+  const maxRank = sortedDates.length - 1 || 1;
+  events.forEach(e => {
+    if (e.lat && e.lng) {
+      const t = (dateRank[e.date] || 0) / maxRank;
+      const color = gradientColor(t);
+      const m = L.marker([e.lat, e.lng], {icon: makeIcon(color, e.genre)}).bindPopup(makePopup(e), {maxWidth: 350});
+      markers.addLayer(m);
+    }
+  });
+  document.getElementById('count').textContent = `${events.filter(e=>e.lat&&e.lng).length} / ${events.length} events mapped`;
+}
+
+function getFiltered() {
+  if (activeFilter === 'days') {
+    const now = new Date();
+    const end = new Date(now); 
+    end.setDate(end.getDate() + activeDays);
+    const startStr = now.toISOString().slice(0,10);
+    const endStr = end.toISOString().slice(0,10);
+    return allEvents.filter(e => e.date >= startStr && e.date <= endStr);
+  } else if (activeFilter === 'date' && activeDateVal) {
+    return allEvents.filter(e => e.date === activeDateVal);
+  }
+  return allEvents;
+}
+
+function filterByDays(days) {
+  activeDays = parseInt(days);
+  activeFilter = 'days';
+  const label = days == 0 ? 'today only' : days == 1 ? '1 day' : `${days} days`;
+  document.getElementById('slider-label').textContent = label;
+  showEvents(getFiltered());
+}
+
+function filterDate(d) { 
+  activeFilter='date'; 
+  activeDateVal=d; 
+  showEvents(getFiltered()); 
+}
+
+function switchCity(city) {
+  currentCity = city;
+  document.getElementById('btn-berlin').classList.toggle('active', city==='berlin');
+  document.getElementById('btn-paris').classList.toggle('active', city==='paris');
+  const c = CITIES[city];
+  map.setView([c.lat, c.lng], c.zoom);
+  document.getElementById('count').textContent = 'Loading...';
+  fetch(c.file).then(r=>r.json()).then(data => {
+    allEvents = data;
+    // Reset slider to current value and apply filter
+    const slider = document.getElementById('date-slider');
+    activeDays = parseInt(slider.value);
+    filterByDays(activeDays);
+  }).catch(e => {
+    document.getElementById('count').textContent = `Error loading ${c.file} — run scraper first`;
+  });
+}
+
+// --- Resources layer ---
+const CATEGORY_COLORS = {
+  'Experimental Music Venue': '#e94560',
+  'Workshop / Sound Art': '#f59e0b',
+  'Art Workshop / Institute': '#10b981',
+  'Baroque / Early Music': '#3b82f6',
+  'Witchy / Occult': '#7c3aed'
+};
+
+function makeResourceIcon(r) {
+  const color = CATEGORY_COLORS[r.category] || '#7c3aed';
+  return L.divIcon({
+    className: '',
+    html: `<div style="position:relative;display:flex;align-items:center;gap:3px;">
+      <div style="width:18px;height:18px;min-width:18px;background:${color};border:2.5px solid #fff;border-radius:4px;box-shadow:0 0 6px rgba(0,0,0,0.35);display:flex;align-items:center;justify-content:center;font-size:10px;line-height:1;">${r.icon||'📍'}</div>
+      <span style="font-size:10px;color:#333;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 5px #fff,0 0 8px #fff;font-weight:700;font-family:system-ui;pointer-events:none;">${esc(r.name)}</span>
+    </div>`,
+    iconSize: [120, 18], iconAnchor: [9, 9], popupAnchor: [0, -10]
+  });
+}
+
+function makeResourcePopup(r) {
+  const linkHtml = r.url ? `<a class="res-link" href="${esc(r.url)}" target="_blank">${esc(r.url)}</a>` : '';
+  return `<div class="res-category">${esc(r.category)}</div>
+<div class="venue resource">${esc(r.name)}</div>
+<div style="color:#888;font-size:12px;margin:3px 0;">${esc(r.address)}</div>
+<div class="desc">${esc(r.description)}</div>
+${linkHtml}`;
+}
+
+function loadResources() {
+  fetch('resources_berlin.json').then(r=>r.json()).then(data => {
+    resourcesData = data;
+    data.forEach(r => {
+      if (r.lat && r.lng) {
+        const m = L.marker([r.lat, r.lng], {icon: makeResourceIcon(r)})
+          .bindPopup(makeResourcePopup(r), {maxWidth: 350});
+        resourcesLayer.addLayer(m);
+      }
+    });
+  }).catch(()=>{});
+}
+
+function toggleResources() {
+  resourcesVisible = !resourcesVisible;
+  const btn = document.getElementById('btn-resources');
+  if (resourcesVisible) {
+    map.addLayer(resourcesLayer);
+    btn.classList.add('toggle-on');
+  } else {
+    map.removeLayer(resourcesLayer);
+    btn.classList.remove('toggle-on');
+  }
+}
+
+loadResources();
+
+// Initial load
+document.getElementById('slider-label').textContent = '14 days';
+switchCity('berlin');
+</script>
+</body>
+</html>

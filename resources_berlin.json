@@ -1,0 +1,172 @@
+[
+  {
+    "name": "Ausland",
+    "category": "Experimental Music Venue",
+    "address": "Lychener Straße 60, 10437 Berlin",
+    "lat": 52.5417,
+    "lng": 13.4133,
+    "url": "https://ausland.berlin",
+    "description": "Independent basement venue run by a volunteer collective since 2002. Music, film, performance, workshops, residencies. FLINTA-forward booking.",
+    "icon": "🎵"
+  },
+  {
+    "name": "KM28",
+    "category": "Experimental Music Venue",
+    "address": "Karl-Marx-Straße 28, 12043 Berlin",
+    "lat": 52.4834,
+    "lng": 13.4412,
+    "url": "https://www.km28.de",
+    "description": "Volunteer-run nonprofit venue for new and experimental concert music. Founded 2018.",
+    "icon": "🎵"
+  },
+  {
+    "name": "Labor Sonor @ KuLe",
+    "category": "Experimental Music Venue",
+    "address": "Auguststraße 10, 10117 Berlin",
+    "lat": 52.5265,
+    "lng": 13.3928,
+    "url": "http://laborsonor.de",
+    "description": "Monthly experimental music series since 2000. Three 20-min sets, always Mondays. Birthplace of the 'echtzeitmusik' term.",
+    "icon": "🎵"
+  },
+  {
+    "name": "Salon Bruit",
+    "category": "Experimental Music Venue",
+    "address": "Kastanienallee 77, 10435 Berlin",
+    "lat": 52.5399,
+    "lng": 13.4134,
+    "url": "http://www.salonbruit.org",
+    "description": "Tiny 35-seat room for experimental electronic, electro-acoustic, and noise. Usually Fridays. Cover ~€3.",
+    "icon": "🎵"
+  },
+  {
+    "name": "Experimentik @ Tik Nord",
+    "category": "Experimental Music Venue",
+    "address": "Rigaer Straße 77, 10247 Berlin",
+    "lat": 52.5145,
+    "lng": 13.4625,
+    "url": "https://experimentik.tumblr.com",
+    "description": "Concert series every third Wednesday. New and experimental music.",
+    "icon": "🎵"
+  },
+  {
+    "name": "Morphine Raum",
+    "category": "Experimental Music Venue",
+    "address": "Köpenicker Straße 8, 10997 Berlin",
+    "lat": 52.5025,
+    "lng": 13.4295,
+    "url": null,
+    "description": "Small experimental music venue in Kreuzberg.",
+    "icon": "🎵"
+  },
+  {
+    "name": "Sowieso",
+    "category": "Experimental Music Venue",
+    "address": "Weisestraße 24, 12049 Berlin",
+    "lat": 52.4782,
+    "lng": 13.4226,
+    "url": null,
+    "description": "Neukölln venue for improvised and experimental music.",
+    "icon": "🎵"
+  },
+  {
+    "name": "Wendel",
+    "category": "Experimental Music Venue",
+    "address": "Schlesische Straße 42, 10997 Berlin",
+    "lat": 52.4985,
+    "lng": 13.4473,
+    "url": null,
+    "description": "Experimental music venue in Kreuzberg.",
+    "icon": "🎵"
+  },
+  {
+    "name": "Exploratorium Berlin",
+    "category": "Workshop / Sound Art",
+    "address": "Mehringdamm 55, 10961 Berlin",
+    "lat": 52.4922,
+    "lng": 13.3876,
+    "url": "https://exploratorium-berlin.de",
+    "description": "Dedicated space for musical improvisation. Concerts, weekend workshops, courses, ensembles, open sessions. Instruments, voice, movement, theatre, visual arts, poetry.",
+    "icon": "🎓"
+  },
+  {
+    "name": "Errant Bodies / Errant Sound",
+    "category": "Workshop / Sound Art",
+    "address": "Kollwitzstraße 97, 10435 Berlin",
+    "lat": 52.5368,
+    "lng": 13.4179,
+    "url": "http://www.errantbodies.org",
+    "description": "Sound art research platform + space. Workshops, residencies, exhibitions, publishing. Focus on sound art, voice, spatial practices.",
+    "icon": "🔊"
+  },
+  {
+    "name": "ohrenhoch der Geräuschladen",
+    "category": "Workshop / Sound Art",
+    "address": "Weichselstraße 49, 12045 Berlin",
+    "lat": 52.4869,
+    "lng": 13.4360,
+    "url": "https://www.ohrenhoch.berlin",
+    "description": "Sound gallery open every Sunday 2–9pm. Electroacoustic works on loop speaker installation. Workshops for kids/young people.",
+    "icon": "🔊"
+  },
+  {
+    "name": "SPEKTRUM",
+    "category": "Workshop / Sound Art",
+    "address": "Bürknerstraße 12, 12047 Berlin",
+    "lat": 52.4889,
+    "lng": 13.4290,
+    "url": "http://spektrumberlin.de",
+    "description": "Art-science-technology space. Sound performances, listening sessions, soundscape projects. 'Do-it-together' ethos.",
+    "icon": "🔊"
+  },
+  {
+    "name": "Berlin Art Institute (BAI)",
+    "category": "Art Workshop / Institute",
+    "address": "Prenzlauer Promenade 149-152, 13189 Berlin",
+    "lat": 52.5607,
+    "lng": 13.4310,
+    "url": "https://berlinartinstitute.com",
+    "description": "Art school, residency, incubator. Workshops, masterclasses, exhibitions. Experimental drawing, portfolio courses, spring academy.",
+    "icon": "🎨"
+  },
+  {
+    "name": "Akademie für Alte Musik Berlin (AKAMUS)",
+    "category": "Baroque / Early Music",
+    "address": "Gendarmenmarkt, 10117 Berlin",
+    "lat": 52.5138,
+    "lng": 13.3927,
+    "url": "https://akamus.de",
+    "description": "World-class period-instrument ensemble. Subscription series at Konzerthaus. Baroque opera at Staatsoper. Often with RIAS Kammerchor.",
+    "icon": "🎻"
+  },
+  {
+    "name": "Pierre Boulez Saal",
+    "category": "Baroque / Early Music",
+    "address": "Französische Straße 33d, 10117 Berlin",
+    "lat": 52.5155,
+    "lng": 13.3908,
+    "url": "https://boulezsaal.de",
+    "description": "Intimate, beautiful hall. Chamber music and smaller ensembles including early music. Barenboim-Said Akademie.",
+    "icon": "🎻"
+  },
+  {
+    "name": "Suspiria Bar",
+    "category": "Witchy / Occult",
+    "address": "Graefestraße 17, 10967 Berlin",
+    "lat": 52.4916,
+    "lng": 13.4171,
+    "url": "https://suspiriabar.com",
+    "description": "Witchy bar inspired by the Argento film. Tarot & cocktail nights every second Thursday, séances, Walpurgisnacht, burlesque.",
+    "icon": "🔮"
+  },
+  {
+    "name": "Gelegenheiten",
+    "category": "Experimental Music Venue",
+    "address": "Weserstraße 176, 12045 Berlin",
+    "lat": 52.4865,
+    "lng": 13.4380,
+    "url": null,
+    "description": "Non-commercial space in a former butcher shop in Neukölln. Free concerts, film, exhibitions, readings. All events free. Quiet instruments only, must end by 22:00.",
+    "icon": "🎵"
+  }
+]
