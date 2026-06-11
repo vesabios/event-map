@@ -58,14 +58,13 @@
   <button id="btn-berlin" class="active" onclick="switchCity('berlin')">Berlin</button>
   <button id="btn-paris" onclick="switchCity('paris')">Paris</button>
   <div class="sep"></div>
-  <div style="display:flex;align-items:center;gap:8px;">
-    <span style="font-size:11px;color:#666;">Today</span>
-    <input type="range" id="date-slider" min="0" max="14" value="14" 
-           style="width:120px;" onchange="filterByDays(this.value)">
-    <span style="font-size:11px;color:#666;">2 weeks</span>
-    <span id="slider-label" style="font-size:11px;color:#888;margin-left:4px;">14 days</span>
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="font-size:11px;color:#666;">From</span>
+    <input type="date" id="date-from" onchange="applyRange()">
+    <span style="font-size:11px;color:#666;">To</span>
+    <input type="date" id="date-to" onchange="applyRange()">
+    <button id="btn-trip" onclick="setTrip()" title="Jump to my July trip window">✈️ My trip</button>
   </div>
-  <input type="date" id="date-pick" onchange="filterDate(this.value)" style="display:none;">
   <div class="sep"></div>
   <button id="btn-resources" onclick="toggleResources()">🔮 Venues & Resources</button>
   <div class="sep"></div>
@@ -82,11 +81,11 @@ const CITIES = {
   paris:  { lat: 48.8566, lng: 2.3522, zoom: 12, file: 'events_paris.json' }
 };
 
+// Trip window — defaults the date range on load. Update when plans change.
+const TRIP = { start: '2026-07-01', end: '2026-07-31' };
+
 let currentCity = 'berlin';
 let allEvents = [];
-let activeFilter = 'days';
-let activeDateVal = '';
-let activeDays = 14;
 
 const map = L.map('map').setView([CITIES.berlin.lat, CITIES.berlin.lng], 12);
 L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
@@ -192,31 +191,20 @@ function showEvents(events) {
 }
 
 function getFiltered() {
-  if (activeFilter === 'days') {
-    const now = new Date();
-    const end = new Date(now); 
-    end.setDate(end.getDate() + activeDays);
-    const startStr = now.toISOString().slice(0,10);
-    const endStr = end.toISOString().slice(0,10);
-    return allEvents.filter(e => e.date >= startStr && e.date <= endStr);
-  } else if (activeFilter === 'date' && activeDateVal) {
-    return allEvents.filter(e => e.date === activeDateVal);
-  }
-  return allEvents;
+  const from = document.getElementById('date-from').value;
+  const to = document.getElementById('date-to').value;
+  return allEvents.filter(e =>
+    (!from || e.date >= from) && (!to || e.date <= to));
 }
 
-function filterByDays(days) {
-  activeDays = parseInt(days);
-  activeFilter = 'days';
-  const label = days == 0 ? 'today only' : days == 1 ? '1 day' : `${days} days`;
-  document.getElementById('slider-label').textContent = label;
+function applyRange() {
   showEvents(getFiltered());
 }
 
-function filterDate(d) { 
-  activeFilter='date'; 
-  activeDateVal=d; 
-  showEvents(getFiltered()); 
+function setTrip() {
+  document.getElementById('date-from').value = TRIP.start;
+  document.getElementById('date-to').value = TRIP.end;
+  applyRange();
 }
 
 function switchCity(city) {
@@ -228,10 +216,7 @@ function switchCity(city) {
   document.getElementById('count').textContent = 'Loading...';
   fetch(c.file).then(r=>r.json()).then(data => {
     allEvents = data;
-    // Reset slider to current value and apply filter
-    const slider = document.getElementById('date-slider');
-    activeDays = parseInt(slider.value);
-    filterByDays(activeDays);
+    applyRange();
   }).catch(e => {
     document.getElementById('count').textContent = `Error loading ${c.file} — run scraper first`;
   });
@@ -294,8 +279,9 @@ function toggleResources() {
 
 loadResources();
 
-// Initial load
-document.getElementById('slider-label').textContent = '14 days';
+// Initial load — default the date range to the trip window
+document.getElementById('date-from').value = TRIP.start;
+document.getElementById('date-to').value = TRIP.end;
 switchCity('berlin');
 </script>
 </body>
