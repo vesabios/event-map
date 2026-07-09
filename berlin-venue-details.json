@@ -1,0 +1,846 @@
+{
+ "km28": {
+  "description": "A volunteer-run micro-venue on Karl-Marx-Straße in Neukölln's Reuterkiez, KM28 has been dedicated to new and experimental concert music — free improvisation, Echtzeitmusik, left-field composition — since 2018. The room is unassuming, with a small bar, hosting two to three concerts a week for a dedicated crowd of 50 to 100 people (some standing) who listen in near silence. Entry is by donation, with proceeds going entirely to the musicians; the venue received the nationwide \"Applaus\" award for performance venues in 2021.",
+  "review": {
+   "text": "A volunteer-organized venue that hosts around two to three concerts weekly in Neukölln's Reuterkiez neighbourhood, with entry by donation at the door.",
+   "source": "Zensounds — A Guide to Berlin's Experimental Music Scene"
+  },
+  "links": [
+   {
+    "label": "Official Site",
+    "url": "https://www.km28.de"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/km28berlin/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/KM28Berlin/"
+   },
+   {
+    "label": "KM28 Radio (Mixcloud)",
+    "url": "https://www.mixcloud.com/km28radio/"
+   },
+   {
+    "label": "Live recording (Bandcamp)",
+    "url": "https://triptickstapes.bandcamp.com/album/km28"
+   }
+  ]
+ },
+ "sowieso": {
+  "description": "A small, intimate bar in a former butcher's shop on Weisestraße in Neukölln's Schillerkiez, Sowieso has hosted free jazz, improvisation, and experimental concerts since founder Marc van der Kemp opened it in 2008. Seating around 40 guests, the room draws adventurous duos and trios — pianists like Aki Takase and Kaja Draksler, gamelan ensembles, contemporary jazz — for donation-based shows most nights. Since Marc's retirement in 2021 it has been run by WieMusik e.V., a volunteer collective of musicians keeping the club's programming alive.",
+  "review": {
+   "text": "A microvenue dedicated to free jazz and improvised music in Neukölln's Schillerkiez, run in a former butcher's shop.",
+   "source": "Zensounds — A Guide to Berlin's Experimental Music Scene"
+  },
+  "links": [
+   {
+    "label": "Official Site",
+    "url": "http://www.sowiesoberlin.com/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/sowieso_berlin/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/SowiesoNeukoelln/"
+   }
+  ]
+ },
+ "donau115": {
+  "description": "A cosy neighbourhood jazz bar behind a shop window on Donaustraße in Neukölln, Donau115 punches above its size, hosting concerts almost every night from Tuesday to Saturday in a room that fills up fast at around 50 people. Its self-described \"experimental programme\" spans traditional and avant-garde jazz and improvised music, which earned it the APPLAUS venue award in 2015. Entry is by donation, typically 10-20 euros.",
+  "review": {
+   "text": "Small but oh yeah! Jazz in Neukölln.",
+   "source": "visitBerlin.de"
+  },
+  "links": [
+   {
+    "label": "Official Site",
+    "url": "https://donau115.de"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/donau115/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/donau115"
+   },
+   {
+    "label": "visitBerlin profile",
+    "url": "https://www.visitberlin.de/en/donau-115"
+   }
+  ],
+  "photos": [
+   "https://www.visitberlin.de/system/files/styles/visitberlin_gallery_item_visitberlin_mobile_1x/private/image/donau115_c_Dovile_Sermokas_web.jpg.jpg",
+   "https://www.visitberlin.de/system/files/styles/visitberlin_gallery_item_visitberlin_mobile_1x/private/image/donau115_3_c_Niklas_Alt_web.jpg.jpg",
+   "https://www.visitberlin.de/system/files/styles/visitberlin_gallery_item_visitberlin_mobile_1x/private/image/donau115_1_c_Niklas_Alt_web_0.jpg.jpg"
+  ]
+ },
+ "spektrum": {
+  "description": "SPEKTRUM occupied a striking expressionist-era building (designed by Franz Hoffmann and Bruno Taut) on Bürknerstraße in Neukölln, with a 5-meter-high, split-level event room built for audiovisual and sound-art performance. From August 2014 to March 2019 it hosted live acts blending dance, technology, and sound — self-built instruments, sensors, projection work — under a \"do-it-together-with-others\" ethos as a transdisciplinary art/science/community space. The venue closed in March 2019; its old spektrumberlin.de domain has since been taken over by an unrelated hotel-booking site, but its history and programme archive remain at spektrumberlin.org.",
+  "review": {
+   "text": "A space of convergence for cultural communities and transdisciplinary groups emerging and operating in and off Berlin, presenting technology-based artworks, science-focused events, and futuristic utopias.",
+   "source": "SPEKTRUM Berlin (project archive)"
+  },
+  "links": [
+   {
+    "label": "History / archive site",
+    "url": "https://spektrumberlin.org/project.html"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/spektrumberlin/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/spektrumberlin/"
+   }
+  ],
+  "photos": [
+   "https://spektrumberlin.org/fileadmin/_processed_/f/8/csm_fulcrum_robert-seidel_spektrum2018_2_7d72372771.jpg",
+   "https://spektrumberlin.org/fileadmin/_processed_/7/a/csm_spektrum_entrance_resized_0aa5e77430.jpg",
+   "https://spektrumberlin.org/fileadmin/_processed_/8/d/csm_spektrum_event_space._resized__1__48cc2348a8.jpg"
+  ]
+ },
+ "arkaoda": {
+  "description": "A café by day and bar/venue by night on Karl-Marx-Platz, Arkaoda pairs a street-level bar with a basement room built by Studio SPC for tightly calibrated acoustics — a former bowling area repurposed for gigs. Since opening in January 2018 it has become a Neukölln meeting point for post-punk, krautrock, dub, ambient, disco, and other left-field electronic sounds, mixing concerts, DJ nights, and record-label parties.",
+  "review": {
+   "text": "A multifunctional venue with a rich program of concerts, live sets and parties, hosted in a multipurpose event space featuring perfectly-calibrated acoustics in the basement.",
+   "source": "CeeCee Berlin"
+  },
+  "links": [
+   {
+    "label": "Official Site",
+    "url": "https://berlin.arkaoda.com"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/arkaodaberlin/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/berlinarkaoda/"
+   }
+  ],
+  "photos": [
+   "https://ceecee.cc/wp-content/uploads/2022/03/Arkaoda_Newsletter_March-2022_Arundhati-Shenoy-for-CeeCee-Berlin_9-1024x1024.jpg"
+  ]
+ },
+ "morphine": {
+  "description": "Tucked in a backyard off Köpenicker Straße in Kreuzberg, Morphine Raum is a working recording studio — run by producer and Morphine Records founder Rabih Beaini — that doubles as an intimate performance and project space, with mics, console, and instruments sharing the same open room. Since spring 2020 it has become one of the most exciting stages for Echtzeit and experimental electronic music in Berlin, hosting local and international artists (festivals like CTM have collaborated there) across techno, ambient, drone, and genre-agnostic sound work.",
+  "review": {
+   "text": "An intimate space lovingly decorated down to the last detail, and reduced to the essentials - the sound.",
+   "source": "field-notes.berlin"
+  },
+  "links": [
+   {
+    "label": "Official Site (Raum)",
+    "url": "https://morphinerecords.com/raum"
+   },
+   {
+    "label": "Events",
+    "url": "https://morphinerecords.com/events"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/morphine_records_raum/"
+   },
+   {
+    "label": "Live recording (Bandcamp)",
+    "url": "https://ivanzoloto.bandcamp.com/album/morphine-raum-berlin"
+   }
+  ],
+  "photos": [
+   "https://morphinerecords.com/media/pages/raum/112092561-1738871861/mics.jpeg",
+   "https://morphinerecords.com/media/pages/raum/1587956046-1738871861/console1.jpeg",
+   "https://morphinerecords.com/media/pages/raum/3215916209-1738871862/studio1.jpeg"
+  ]
+ },
+ "exploratorium": {
+  "description": "A dedicated concert hall for free improvisation in Kreuzberg, since June 2023 housed in a purpose-fitted 534 sqm space on Zossener Straße after 19 years at the Sarottihöfe. The main hall has a dark wooden floor, exposed metal trusses hung with spotlights, and light wood paneling behind the stage — built for close, attentive listening rather than spectacle. Roughly every three weeks it hosts concerts drawing on the international free-improv scene (music, but also dance, poetry and theatre), alongside workshops, courses and a research library holding the Lilli-Friedemann-Archiv.",
+  "review": {
+   "text": "Das Gemurmel war schon abgeebbt, die Blicke schweiften über den dunklen Holzfußboden — the murmur had already subsided, gazes drifted across the dark wooden floor.",
+   "source": "Tagesspiegel"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://exploratorium-berlin.de"
+   },
+   {
+    "label": "About",
+    "url": "https://exploratorium-berlin.de/en/about-us/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/exploratorium_berlin/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/exploratoriumberlin/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Exploratorium_Berlin"
+   }
+  ],
+  "photos": [
+   "https://exploratorium-berlin.de/wp-content/uploads/resized/2024/05/saal-768x708-c-center.png",
+   "https://exploratorium-berlin.de/wp-content/uploads/resized/2024/06/12-05-10-Gerwin-Pesonen-Voutchkova-Bildarchiv-exploratorium-berlin_P1190064-e1718628255376-800x782-c-center.jpg"
+  ]
+ },
+ "kotti-shop": {
+  "description": "A small, scrappy non-profit project space set into the ground floor of the Neue Kreuzberger Zentrum, right on top of Kottbusser Tor — as street-level and neighborhood-embedded as Berlin project spaces get. Founded in 2008 by Annette Knol and Stefan Endewardt, it runs exhibitions, performances, readings, experimental concerts and art-film screenings, including the long-running \"Sentimental Punk\" series where sound artists rescore compilations of experimental film. It doubles as an informal activity space for kids and neighbors from the block above it.",
+  "review": {
+   "text": "bietet Raum für Experimente und regelmäßig stattfindende Ausstellungen, Performances, Konzerte und Filmvorführungen — offers space for experiments and regularly occurring exhibitions, performances, concerts, and film screenings.",
+   "source": "ART at Berlin"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://kotti-shop.net/en/"
+   },
+   {
+    "label": "Programme (Tumblr)",
+    "url": "https://kotti-shop-programm.tumblr.com/"
+   },
+   {
+    "label": "Instagram (Kotti-Shop / SuperFuture)",
+    "url": "https://www.instagram.com/kottishop_superfuture/"
+   },
+   {
+    "label": "Neighborhood profile (rundumkotti)",
+    "url": "https://www.rundumkotti.de/orte-im-kiez/kotti-shop/"
+   }
+  ],
+  "photos": [
+   "https://kotti-shop.net/wp-content/uploads/2021/07/Front.jpg",
+   "https://kotti-shop.net/wp-content/uploads/2021/06/Spam-Club_Farbe-1-1024x724.jpg"
+  ]
+ },
+ "westgermany": {
+  "description": "A raw, DIY concert space run by a non-profit collective on the second floor above Kottbusser Tor, in a former \"wrecked doctor's office\" behind a sticker-covered door. It describes itself as a heterotopian-utopian project connecting social critique and activism with high art and Kiez culture, and its calendar mixes experimental and improvised music with noise, cabaret and performance art in an unpolished, community-run atmosphere. Open only Thursday to Sunday nights, it's one of Kreuzberg's smaller, more artist-driven live rooms.",
+  "review": {
+   "text": "A non-profit project located in a destroyed doctor's office in the middle of Berlin's Kottbusser Tor area... one of Berlin's finest small live music venues.",
+   "source": "Digital in Berlin"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://westgermany.org"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/pages/West-Germany-Venue/147586835294246"
+   },
+   {
+    "label": "Rausgegangen listing",
+    "url": "https://rausgegangen.de/en/locations/west-germany/"
+   },
+   {
+    "label": "DICE listing",
+    "url": "https://dice.fm/venue/west-germany-qb3x"
+   }
+  ],
+  "photos": [
+   "https://westgermany.org/wp-content/uploads/2025/04/img_6924.jpg"
+  ]
+ },
+ "silent-green": {
+  "description": "A cultural quarter built into Wedding's former crematorium, opened 1912 and repurposed since 2013 into a campus of roughly 100 creative tenants around two very different event spaces. The Kuppelhalle is a 17-metre domed columbarium hall with niches once used for urns, seating up to 400 for concerts, screenings and readings in a hushed, sacred atmosphere; the Betonhalle is a 1,600 sqm underground concrete hall completed in 2019 — the former automatic coffin store — that hosts up to 1,000 for club-scale concerts and festivals. Resident tenants include Musicboard Berlin, !K7, transmediale e.V. and the Arsenal film archive, and the on-site MARS café-bar anchors the whole complex.",
+  "review": {
+   "text": "This 'cultural quarter' on the grounds of a former crematorium hosts two event spaces.",
+   "source": "zensounds.de — A Guide to Berlin's Experimental Music Scene"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://silent-green.net"
+   },
+   {
+    "label": "About",
+    "url": "https://www.silent-green.net/en/about-us"
+   },
+   {
+    "label": "Programme",
+    "url": "https://www.silent-green.net/en/programme"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/silent.green/"
+   }
+  ],
+  "photos": [
+   "https://www.silent-green.net/fileadmin/_processed_/6/e/csm_Betonhalle_UG1_CSchlegelmilch_1920px_web6_44076ae94b.jpg",
+   "https://www.silent-green.net/fileadmin/_processed_/a/b/csm_silent_green_BerndBrundert_1920px_web1_8c94b669f6.png"
+  ]
+ },
+ "echo-buecher": {
+  "description": "A small, futuristic-looking bookshop in Gesundbrunnen dedicated entirely to music and sound — books on club culture, electronic music history and sound theory sit alongside zines, sound objects and a tight selection of vinyl from independent labels. Run by David Armengou, the airy room (designed by Petra Trefzger) doubles as an event space for book presentations, DJ sets, small live/sound performances and workshops, giving it the feel of a listening room as much as a shop.",
+  "review": {
+   "text": "A space for contemporary music, sound and club culture, with a focus on electronic music and techno lifestyle — a bookstore for the sounds of everyday life.",
+   "source": "ceecee.cc"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://echobuecher.com"
+   },
+   {
+    "label": "Home",
+    "url": "https://echobuecher.com/en/home/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/echobuecher/"
+   }
+  ],
+  "photos": [
+   "https://echobuecher.com/wp/wp-content/uploads/2014/10/bookstore.jpg",
+   "https://echobuecher.com/wp/wp-content/uploads/2014/09/selection_events_04.jpg"
+  ]
+ },
+ "richten25": {
+  "description": "A newly opened (summer 2024) artist-run project space for experimental music and art in Wedding, run by the nonprofit Odamusik e.V. on a volunteer, donation-supported basis. Its opening weeks alone drew a serious international free-improv/experimental roster (Audrey Chen, Eliad Wagner, Transsonic, Don Malfon, Sofia Salvo and others), positioning it alongside exploratorium and Richten25's Wedding neighbor silent green as one of the newer rooms feeding Berlin's improvised-music circuit. It hosts interdisciplinary events roughly weekly and does not book more than 60 days ahead.",
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://richten25.de"
+   },
+   {
+    "label": "Events",
+    "url": "https://richten25.de/events"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/richten25_space/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/people/Richten25/61563056552056/"
+   }
+  ],
+  "photos": [
+   "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=768,fit=crop/m5KM4xORevTL2ZZ8/img_5099-m5KnJojWG1IzPkx3.jpg"
+  ]
+ },
+ "ausland": {
+  "description": "A hidden basement space off Lychener Straße in Prenzlauer Berg, ausland has been one of Berlin's central rooms for experimental and improvised music since it opened in 2002, growing out of the 1990s squat scene. It is run collectively and non-commercially, with a program stretching from free improvisation and Echtzeitmusik (the long-running biegungen im ausland series) to noise, performance, film, literature and durational events. The room also functions as infrastructure for the scene: rehearsal space, recording, workshops and artist residencies for the community that plays there.",
+  "review": {
+   "text": "Here, music is not polished for easy consumption; it is raw, improvised, and unafraid of silence.",
+   "source": "Tracks & Tales"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://ausland.berlin/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ausland_(Berlin)"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://ausland.bandcamp.com/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/ausland.berlin"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/ausland.berlin/"
+   },
+   {
+    "label": "Resident Advisor",
+    "url": "https://ra.co/clubs/21511"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ausland_front.jpg",
+   "https://ausland.berlin/fileadmin/user_upload/AllTheRivers/AF_2026-06-21_a_faces.jpg"
+  ]
+ },
+ "errant-sound": {
+  "description": "Errant Sound is an artist-run sound art gallery rather than a concert club: a project space for installation, performance, fieldwork, voice, radio and spatial sound practices. It grew out of Errant Bodies, founded in 2010 by Brandon LaBelle, occupied a project space on Kollwitzstraße in Prenzlauer Berg, and became the independently run association Errant Sound e.V. in 2016/2017. Programming favors process and dialogue over polished performance — recurring formats have included Anima Mundi, Acousmatic Lectures and the Sonic Art Bar listening sessions, alongside residencies, workshops and the DYSTOPIA and Listening Biennial initiatives.",
+  "review": {
+   "text": "Dedicated to experimental work in sound, including performance, fieldwork, voice, radio and spatial practices, through residencies, workshops and exhibitions that emphasize process and dialogue.",
+   "source": "bpigs.com (Berlin project space guide)"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://errantsound.net/"
+   },
+   {
+    "label": "About",
+    "url": "https://errantsound.net/about/"
+   },
+   {
+    "label": "Errant Bodies Press (related)",
+    "url": "https://www.errantbodies.org"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/errant.sound/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/errantsound/"
+   }
+  ],
+  "photos": [
+   "https://errantsound.net/wp/wp-content/themes/errant_fullby/img/ABOUT.jpg",
+   "https://errantsound.net/wp/wp-content/themes/errant_fullby/img/EXHIBITIONS.jpg"
+  ]
+ },
+ "panda": {
+  "description": "PANDA platforma is an interdisciplinary cultural venue tucked into a small courtyard of the Kulturbrauerei in Prenzlauer Berg, running since 2009. It's an intimate room (around 60 seats) that mixes experimental music with artist talks, exhibitions, theatre, multilingual readings and club nights, and has built a particular role as a safe-space cultural home for the Russian-speaking and post-Soviet diaspora and LGBTQI communities in Berlin. It operates as a non-commercial, largely volunteer-run institution within the Kulturbrauerei complex, staging four to six events a week.",
+  "review": {
+   "text": "PANDA has become not only the most important destination for cultural creators in the Russian-speaking community, but also a fixture of alternative art in Berlin.",
+   "source": "field notes"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://panda-platforma.berlin/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/panda_kulturplattform/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/PANDAplatforma/"
+   }
+  ],
+  "photos": [
+   "https://panda-platforma.berlin/wp-content/uploads/00_IMG_8565_crop_s.jpg"
+  ]
+ },
+ "labor-sonor": {
+  "description": "Labor Sonor is a monthly concert series held in the basement room of KuLe (Kunst und Leben), a long-running artist-housing collective on Auguststraße in Mitte. Founded in 2000 by Gregor Hotz, Andrea Neumann and Steffi Weismann to build a platform beyond established institutions, it became one of the defining stages of Berlin's Echtzeitmusik scene — real-time composer-performer music bordering new music, electro-acoustic improvisation, noise, sound art and performance. Evenings typically run three sets of 20-30 minutes each, always on Mondays; over more than two decades, upward of 600 artists from some 30 countries have played the room, now curated by Fernanda Farah, Christian Kesten, Andrea Neumann, Arthur Rother and Derek Shirley.",
+  "review": {
+   "text": "In the KuLe room, there is solemnity and intimacy and incredible acoustics. The room has the plasticity to transform itself into what we make of it and it seems to shape us too.",
+   "source": "Labor Sonor / field notes"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "http://laborsonor.de/"
+   },
+   {
+    "label": "About",
+    "url": "https://laborsonor.de/about/"
+   },
+   {
+    "label": "Kunsthaus KuLe listing",
+    "url": "https://kunsthauskule.de/Labor-Sonor-1"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/laborsonor"
+   }
+  ],
+  "photos": [
+   "http://laborsonor.de/wp/wp-content/uploads/2021/06/labor-sonor-header.png",
+   "http://laborsonor.de/wp/wp-content/uploads/2023/09/kunsthaus-kule-1024x1024.jpg"
+  ]
+ },
+ "hosek": {
+  "description": "Hošek Contemporary is a gallery, performance space and artist residency housed aboard the MS Heimatland, a barge built in 1910 that once hauled munitions, moored at Fischerinsel in Mitte since the gallery relocated onto it in 2018. Founded in 2016 by Petr Hošek, the boat's hold and deck host site-specific installations, experimental sound work, dance and weekly improvised-music sets, plus the annual Hošek Contemporary Prize since 2021. In 2024/2025 the space faced real instability — a roof collapse injured attendees at an event in September 2024, and the Historic Port of Berlin's harbor reorganization has pushed the gallery toward eviction from its Fischerinsel mooring.",
+  "review": {
+   "text": "Since its founding in 2016, it has become an important venue for experimental music, performance, and site-specific art.",
+   "source": "field notes"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.hosekcontemporary.com/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ho%C5%A1ek_Contemporary"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/hosekcontemporary"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/hosekcontemporary"
+   }
+  ],
+  "photos": [
+   "https://static.wixstatic.com/media/177888_da1de7db2d10442fa48b4c37d17863b2~mv2.jpg/v1/fit/w_2500,h_1330,al_c/177888_da1de7db2d10442fa48b4c37d17863b2~mv2.jpg"
+  ]
+ },
+ "st-elisabeth": {
+  "description": "St. Elisabeth-Kirche is Karl Friedrich Schinkel's largest Berlin suburban church, built 1832-35 in a spare, columned neoclassical style, gutted by firebombing in 1945 and left as a ruin until restoration (1999-2001) turned it into a cultural venue. Run by Kultur Büro Elisabeth alongside the neighboring Villa Elisabeth, the 315 sqm, high-ceilinged sanctuary (seating up to 350) is now a stage for new music, sound art, early music, contemporary music theatre, dance and site-specific installation — its scale and acoustics have drawn long-durational and immersive work, from a rare Marginal Consort improvisation marathon to MaerzMusik programming with pieces for Ellen Fullman's Long String Instrument and JACK Quartet.",
+  "review": {
+   "text": "The concert, without a written program or explicit divisions, progressed in sections articulated by silences, moving between organic harmonies and dense dissonances, immersing the listener in a suspended experience where the body seemed to dissolve into a continuous vibration.",
+   "source": "Cyclic Defrost (on MaerzMusik at St. Elisabeth-Kirche)"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.elisabeth.berlin/en/cultural-venues/st-elisabeth"
+   },
+   {
+    "label": "Cultural calendar",
+    "url": "https://www.elisabeth.berlin/en/cultural-calendar"
+   },
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/St._Elisabeth_(Berlin-Mitte)"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/st.elisabeth.villaelisabeth/"
+   },
+   {
+    "label": "Marginal Consort live album (Bandcamp)",
+    "url": "https://901editions.bandcamp.com/album/06-06-16-st-elisabeth-kirche-berlin"
+   }
+  ],
+  "photos": [
+   "https://www.elisabeth.berlin/sites/default/files/2025-06/st-elisabeth_3.jpg",
+   "https://www.elisabeth.berlin/sites/default/files/2025-06/aussenansicht_st.elisabeth_kbe.jpg"
+  ]
+ },
+ "boulez-saal": {
+  "description": "An oval, wood-panelled chamber hall designed by Frank Gehry with acoustician Yasuhisa Toyota, seating up to 682 in a fully modular arrangement where the stage can be reconfigured for each program. It sits inside the Barenboim-Said Akademie, the music academy co-founded by Daniel Barenboim and Edward Said, and the room's defining idea is closeness: musicians perform at eye level with the audience rather than on a raised stage. Programming leans toward chamber music, song recitals, Beethoven and Schubert cycles, improvisation, and the West-Eastern Divan Orchestra and Boulez Ensemble, alongside guests like Sir András Schiff and Yo-Yo Ma.",
+  "review": {
+   "text": "One of the hall's core elements is thus the closeness of the audience to the musicians – not seated on a raised dais, the musicians face the audience directly at eye level.",
+   "source": "visitBerlin.de"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.boulezsaal.de/en"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/boulezsaal/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pierre_Boulez_Saal"
+   }
+  ],
+  "photos": [
+   "https://www.boulezsaal.de/Corporate%20pictures%20%28PBS-BSA%29/Architecture%20%26%20building%20%28PBS-BSA%29/Inside/Saal/387/image-thumb__387__meta/200401-Interior-PBS-VolkerKreidler-9.a6068255.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Pierre-Boulez-Saal_2.jpg/500px-Pierre-Boulez-Saal_2.jpg"
+  ]
+ },
+ "konzerthaus": {
+  "description": "A grand neoclassical concert hall on Gendarmenmarkt, originally Karl Friedrich Schinkel's 1821 Königliches Schauspielhaus, rebuilt after WWII bombing damage and reopened as a concert venue in 1984. The Grand Hall is lined with a gallery of 38 busts and holds a four-manual Jehmlich organ with over 5,800 pipes; the acoustics have long been rated among the finest for orchestral and opera repertoire. It is home to the Konzerthausorchester Berlin (led by Joana Mallwitz) and hosts guest orchestras, chamber recitals, and the Young Euro Classic youth-orchestra festival each summer.",
+  "review": {
+   "text": "Beautiful concert hall on Berlin's most beautiful square, with spectacular architecture and fine acoustics.",
+   "source": "Tripadvisor visitor review"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.konzerthaus.de/de/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/konzerthausberlin/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Konzerthaus_Berlin"
+   }
+  ],
+  "photos": [
+   "https://www.konzerthaus.de/media/filer_public/50/3b/503b986b-caf5-4ecd-9354-d2a9e84e2f7b/konzerthaus_berlin_aussenansicht_credit_david_von_becker_3.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/150418_Konzerthaus_Berlin.jpg/500px-150418_Konzerthaus_Berlin.jpg"
+  ]
+ },
+ "radialsystem": {
+  "description": "A former 1881 sewage pumping station on the Spree, its heritage-protected brick machine hall combined with a glass extension since a 2006 conversion into an interdisciplinary arts centre. The 600 m² Main Hall keeps its arched industrial windows and an original crane bridge, and the building also holds a smaller auditorium, studios, a foyer, and a riverside terrace. Programming centers on contemporary dance, new music, and performance, including festivals like Heroines of Sound and Forecast Festival, plus concerts during CTM.",
+  "review": {
+   "text": "Formerly a turn of the century pumping station for the Berlin Wasserwerke, RADIALSYSTEM V currently functions as a cultural centre where new ideas 'radiate' out in all directions.",
+   "source": "Digital in Berlin"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.radialsystem.de/en/venue/uber-uns/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/radialsystem_berlin/"
+   },
+   {
+    "label": "Wikipedia (DE)",
+    "url": "https://de.wikipedia.org/wiki/Radialsystem_(Kulturzentrum)"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Radialsystem_V_%28Berlin%29_%286287329572%29.jpg/500px-Radialsystem_V_%28Berlin%29_%286287329572%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Radialsystem_V_in_berlin.jpg/500px-Radialsystem_V_in_berlin.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Berlin_RadialsystemV_Saal_%28Kesselhaus%29.jpg/500px-Berlin_RadialsystemV_Saal_%28Kesselhaus%29.jpg"
+  ]
+ },
+ "galilaeakirche": {
+  "description": "A red-brick, Gothic-Revival evangelical church built 1909-1910 in Friedrichshain, now run as an independent, non-church venue for music, film, literature, and performance alongside the Youth Resistance Museum. The historic altar and organ remain in place around a raw, high-ceilinged nave that also serves as rehearsal, recording, and exhibition space for artists. Programming skews experimental and left-field: free improvisation, electronic and sound art, world/gamelan music, and DIY indie and punk shows, often starting late evening.",
+  "review": {
+   "text": "This event location has been hosting amazing experimental concerts.",
+   "source": "zensounds.de, A Guide to Berlin's Experimental Music Scene"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://galilaea-kirche.de/en/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/galilaeakirche/"
+   },
+   {
+    "label": "Wikipedia (DE)",
+    "url": "https://de.wikipedia.org/wiki/Galil%C3%A4akirche_(Berlin-Friedrichshain)"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Galil%C3%A4akirche.JPG/500px-Galil%C3%A4akirche.JPG",
+   "https://galilaea-kirche.de/wp-content/uploads/2024/04/musicboard_Plakat_A2_420x5943mm2-scaled-1-724x1024.jpg"
+  ]
+ },
+ "zwingli": {
+  "description": "A neo-Gothic red-brick church from 1908, designed by Jürgen Kröger with an 81-metre tower and, notably, Berlin's first fully electric church lighting. Deconsecrated in practice after decades of disuse following the Wall's construction, it was reclaimed by neighborhood volunteers in 2007 and is now run as a secular, non-profit cultural space (not church-affiliated) inside the historic building. It hosts the contemporary/experimental Audiovisionen concert series alongside classical and choral concerts, a monthly film series, readings, and exhibitions, mostly free or low-cost.",
+  "review": {
+   "text": "Contemporary and experimental concerts in the Audiovisionen series, classical and choral concerts as well as monthly film series — a cultural meeting place operating on a non-profit basis in a historic listed building.",
+   "source": "field-notes.berlin"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.kulturraum-zwinglikirche.de/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/krzk_bln/"
+   },
+   {
+    "label": "Wikipedia (DE)",
+    "url": "https://de.wikipedia.org/wiki/Zwinglikirche_(Berlin)"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Zwinglikirche_Berlin.jpg/500px-Zwinglikirche_Berlin.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Zwinglikirche_Berlin-Friedrichshain%2C_Kirchturm_01.JPG/500px-Zwinglikirche_Berlin-Friedrichshain%2C_Kirchturm_01.JPG"
+  ]
+ },
+ "musikbrauerei": {
+  "description": "A 120-year-old former brewery (the Schneider Brauerei) tucked between Greifswalder Straße and Volkspark Friedrichshain, one of the last authentic industrial sites left in Prenzlauer Berg; its cellars reportedly served as a WWII bunker and later a Stasi listening post. The complex now holds a wood-floored recording hall, an exposed-brick column hall, a skylit former brewing hall, four underground stone-vaulted cellars, and an in-house recording studio, with room for up to 300 guests. It's used for concerts, club-style parties, and film/photo shoots, prized for its cavernous, atmospheric rooms.",
+  "review": {
+   "text": "Nice venue + cosy outdoor area. Good sound also! Great venue with good vibe for (loud) live music.",
+   "source": "Yelp reviews"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://musikbrauerei.com/"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/musikbrauereiberlin/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/Musikbrauerei/"
+   }
+  ],
+  "photos": [
+   "https://musikbrauerei.com/wp-content/uploads/aussen-front2a-2.jpg"
+  ]
+ },
+ "kuehlspot": {
+  "description": "Kühlspot Social Club is a volunteer-run, nonprofit space tucked into a historic, listed courtyard of former workshops in Weißensee, shared with stonemasons and other artists. It stages roughly 200 concerts a year focused on improvised and experimental music, free jazz, contemporary composition, performance and dance, with sliding-scale door prices and doors typically at 20:00. Jazzkeller 69 runs its Freebop sessions here from September to May, and the room doubles as a rentable space for private events and small parties.",
+  "review": {
+   "text": "The Kühlspot e.V. is a non-profit organisation that presents around 200 concerts every year with improvised music, free jazz, jazz, neue Musik, performance art and dance in Berlin Weißensee.",
+   "source": "field-notes.berlin"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://kuehlspot.com"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/kuehlspot_social_club/"
+   }
+  ],
+  "photos": [
+   "https://www.pankow-weissensee-prenzlauerberg.berlin/system/files/styles/visitberlin_bleed_header_visitberlin_mobile_1x/private/image/K%C3%BChlspot%20Social%20Club_0.jpg?h=85c62fcc&itok=KiG0ALsi"
+  ]
+ },
+ "adk-hanseatenweg": {
+  "description": "The Hanseatenweg site of the Akademie der Künste is a 1960 ensemble by architect Werner Düttmann in the Hansaviertel, refurbished in 2011 and protected as a historical monument. Its roughly 2,000 square metres of exhibition halls, garden courtyards and a music studio (seating up to 700) host the Academy's changing art exhibitions and concerts, alongside the Young Academy, the journal Sinn und Form, and the Studio for Electroacoustic Music. A Henry Moore reclining figure sits in the grounds, and the building is a recurring venue for the Berlin Biennale and poesiefestival berlin.",
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://adk.de/besuch/veranstaltungsorte/hanseatenweg"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Akademie_der_K%C3%BCnste_(Berlin-Hansaviertel)"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/3/36/AdK_Berlin_Hanseatenweg%2C_2.jpg"
+  ]
+ },
+ "pas": {
+  "description": "PAS (Petersburg Art Space) is an artist-run space and residency in Moabit with a view onto the Spree, spread across roughly 350 square metres of performance, workshop and studio rooms plus a large project/communication hall. Since opening in June 2017 it has hosted more than 350 non-profit events — concerts, theatre, video installation, film screenings and readings — with a focus on contemporary and experimental art and music, alongside a live/work residency programme for visiting artists and researchers.",
+  "review": {
+   "text": "It is quite a nice nest, like there was no pressure.",
+   "source": "Joey Gavin, quoted in Reset! Network"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://pas-berlin.org"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/pas_berlin/"
+   }
+  ],
+  "photos": [
+   "https://pas-berlin.org/wp-content/uploads/2019/09/Room-for-music-performances.jpg",
+   "https://pas-berlin.org/wp-content/uploads/2019/09/view-to-the-Spree.jpg"
+  ]
+ },
+ "philharmonie": {
+  "description": "Hans Scharoun's Philharmonie (1960–63) put the orchestra at the centre of a pentagonal, tent-roofed hall with terraced 'vineyard-style' seating rising irregularly around the podium — a layout that influenced later halls from Sydney Opera House to the Elbphilharmonie. The 2,440-seat Großer Saal is joined by the smaller Kammermusiksaal, completed in the 1980s to Scharoun and Edgar Wisniewski's designs, which seats around 1,180 for chamber recitals and smaller ensembles. Together they form the home of the Berliner Philharmoniker on Herbert-von-Karajan-Straße in the Kulturforum.",
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.berliner-philharmoniker.de"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Berliner_Philharmonie"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/2/2c/Philharmonie_Berlin.jpg"
+  ]
+ },
+ "halle-tanzbuehne": {
+  "description": "HALLE Tanzbühne Berlin occupies the picturesque Kastanienhof of a more than 100-year-old former police-station/gymnasium building in Prenzlauer Berg, described as having an 'enchanted, morbid charm.' Choreographer Toula Limnaios and composer Ralf R. Ollertz founded it as their rehearsal and production base in 2000, and since 2003 the 140-seat theatre has been the home stage of cie. toula limnaios, one of Berlin's most established contemporary dance ensembles, with a repertoire of more than 30 full-length works. The Swiss Edith Maryon Foundation bought the site in 2012 to protect it from redevelopment and secure the venue long-term.",
+  "links": [
+   {
+    "label": "cie. toula limnaios (official site)",
+    "url": "https://toula.de/en/"
+   },
+   {
+    "label": "visitBerlin profile",
+    "url": "https://www.visitberlin.de/en/halle-tanzbuhne-berlin"
+   }
+  ],
+  "photos": [
+   "https://www.visitberlin.de/system/files/styles/visitberlin_hero_visitberlin_desktop_2x/private/image/Halle_Tanzbuehne_web_0.jpg.webp?itok=0Ajrh9aL"
+  ]
+ },
+ "floating-university": {
+  "description": "Floating University occupies a rainwater retention basin beside the former Tempelhof airfield, receiving runoff since the 1930s and alternating between knee-deep algae-green water and bone-dry, dusty ground depending on rainfall. Built in 2018 by architects raumlaborberlin with students and volunteers, the site holds an open-air auditorium, workshops, a water-filtration laboratory tower, kitchen and bar, functioning as a self-built 'off-shore laboratory for collective, experimental learning.' It now runs as a natureculture and climate-care programme space hosting talks, festivals, performances and ecological research, run by the non-profit Floating e.V.",
+  "review": {
+   "text": "An off-shore laboratory for collective, experimental learning.",
+   "source": "Domus"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://floating-berlin.org"
+   }
+  ],
+  "photos": [
+   "https://floating-berlin.org/files/2021/07/img3346lena.jpg"
+  ]
+ },
+ "oneoff:Künstlerhaus Bethanien": {
+  "description": "Künstlerhaus Bethanien is an internationally oriented artist-residency institution housed in the former Bethanien deaconess hospital on Kottbusser Straße (relocated there in 2010), with 25 studios for visiting artists from around the world. For more than 50 years it has run project workshops, studio residencies and a steady programme of contemporary art exhibitions, open to the public Wednesday–Sunday with free admission during shows. Its large glass facade opens directly onto the exhibition space, giving street-level views into current residents' work.",
+  "review": {
+   "text": "It seems fitting that Künstlerhaus Bethanien's large glass facade opens up into Krys Huba's exhibition.",
+   "source": "Berlin Art Link"
+  },
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://bethanien.de/en/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Bethanien_(Berlin)"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/e/eb/K%C3%BCnstlerhaus_Bethanien%2C_Mariannenplatz%2C_Berlin-Kreuzberg%2C_Bild_1.jpg"
+  ]
+ },
+ "oneoff:Emmaus-Kirche": {
+  "description": "Emmaus-Kirche, built 1890–93 to designs by August Orth on Lausitzer Platz in Kreuzberg, is an active Protestant church that doubles as one of Berlin's better-known concert venues, seating 330 or holding 650 standing. Beyond regular services it hosts classical, contemporary and jazz concerts under the 'Emmaus Kultur' banner, equipped with house PA, lighting, a concert grand piano and production support, and since 2014 has served as the central hub venue for the annual XJAZZ! Festival.",
+  "links": [
+   {
+    "label": "Emmaus Kultur (concert programme)",
+    "url": "https://www.emmaus-kultur.de/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Emmauskirche_(Berlin)"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/6/68/Emmauskirche1_Berlin.JPG"
+  ]
+ },
+ "oneoff:Kapelle Dorotheenstädtischer Friedhof II": {
+  "description": "Dorotheenstädtischer Friedhof II, opened in 1843 on roughly 3 hectares in Gesundbrunnen, is nicknamed the 'Friedhof der Zirkusdirektoren' for the circus figures buried there, alongside composer Otto Nicolai and architect Julius Raschdorff. Its original 1889 chapel was destroyed in the war and rebuilt in 1950/51 as an 'emergency church' (Notkirche) designed by Otto Bartning — a modest brick hall that occasionally hosts small classical concerts (voice, organ) alongside its primary use for funerals.",
+  "links": [
+   {
+    "label": "Cemetery portrait (Ev. Friedhofsverband)",
+    "url": "https://evfbs.de/start/friedhoefe/region-nord/einzeldarstellung/dorotheenstadt-ii/kurzportraet"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/2/2b/Friedhof-Dorotheenstadt-II_Friedhofskapelle_1.jpg"
+  ]
+ },
+ "oneoff:HfM Hanns Eisler": {
+  "description": "The Hochschule für Musik Hanns Eisler Berlin, founded in 1950 and renamed for composer Hanns Eisler in 1964, occupies the historic Neuer Marstall-adjacent building at Charlottenstraße 55 on Gendarmenmarkt, right behind the Konzerthaus. The site houses voice/music-theatre, conducting, piano and composition departments plus two chamber-music halls and a flexible studio hall, and stages nearly 300 public events a year — student concerts, opera productions, masterclasses and recitals — drawing on a faculty that has included Nicolas Altstaedt, Kirill Gerstein and Thomas Quasthoff.",
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.hfm-berlin.de/"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hochschule_f%C3%BCr_Musik_Hanns_Eisler_Berlin"
+   }
+  ],
+  "photos": [
+   "https://upload.wikimedia.org/wikipedia/commons/2/2b/Berlin_Mitte_Charlottenstra%C3%9Fe_55_%2809075005%29.JPG"
+  ]
+ },
+ "oneoff:Akademie der Künste (Pariser Platz)": {
+  "description": "The Akademie der Künste's Pariser Platz building next to the Brandenburg Gate. For the 2026 Kiezsalon series the concerts move between the subterranean bunker level and the rooftop terrace overlooking the Gate.",
+  "links": [
+   {
+    "label": "Akademie der Künste",
+    "url": "https://www.adk.de"
+   },
+   {
+    "label": "Kiezsalon / Digital in Berlin",
+    "url": "https://www.digitalinberlin.de"
+   }
+  ]
+ }
+}

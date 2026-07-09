@@ -9,12 +9,54 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f5f5f5; color: #222; }
-  #map { width: 100%; height: calc(100vh - 60px); }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f5f5f5; color: #222;
+         display: flex; flex-direction: column; height: 100vh; }
+  #main { display: flex; flex: 1; min-height: 0; }
+  #map { flex: 1; position: relative; min-width: 0; }
+  #detail {
+    flex: 0 0 0; width: auto; overflow: hidden; background: #fff;
+    border-left: 1px solid #ddd; transition: flex-basis 0.25s ease;
+  }
+  #detail.open { flex-basis: min(460px, 45%); overflow-y: auto; }
+  #detail-inner { padding: 16px 20px 32px; min-width: 320px; font-size: 13px; line-height: 1.5; }
+  #detail .close-btn {
+    float: right; border: none; background: #f0f0f0; color: #666; cursor: pointer;
+    width: 28px; height: 28px; border-radius: 50%; font-size: 15px; line-height: 1;
+  }
+  #detail .close-btn:hover { background: #e94560; color: #fff; }
+  #detail h2 { font-size: 20px; color: #e94560; margin: 2px 0 2px; line-height: 1.25; }
+  #detail h2 a { color: inherit; text-decoration: none; }
+  #detail h2 a:hover { text-decoration: underline; }
+  #detail .sub { color: #888; font-size: 12px; margin-bottom: 6px; }
+  #detail .photos { display: flex; gap: 6px; overflow-x: auto; margin: 10px 0; }
+  #detail .photos img { height: 120px; border-radius: 6px; flex-shrink: 0; max-width: 260px; object-fit: cover; }
+  #detail .vdesc { color: #444; margin: 8px 0; }
+  #detail blockquote {
+    margin: 10px 0; padding: 8px 12px; border-left: 3px solid #e94560;
+    background: #fdf2f4; color: #555; font-style: italic; border-radius: 0 6px 6px 0;
+  }
+  #detail blockquote .src { display: block; font-style: normal; font-size: 11px; color: #999; margin-top: 3px; }
+  .link-pill {
+    display: inline-block; padding: 3px 10px; margin: 2px 4px 2px 0; border-radius: 12px;
+    background: #f0f0f0; color: #444; font-size: 11px; font-weight: 600; text-decoration: none;
+    border: 1px solid #e2e2e2;
+  }
+  .link-pill:hover { background: #e94560; color: #fff; border-color: #e94560; }
+  .link-pill.music { background: #f3e8ff; color: #7c3aed; border-color: #e5d3fb; }
+  .link-pill.music:hover { background: #7c3aed; color: #fff; }
+  #detail h3 { font-size: 13px; color: #999; text-transform: uppercase; letter-spacing: 0.8px; margin: 16px 0 4px; }
+  .event-card { border: 1px solid #eee; border-radius: 8px; padding: 10px 12px; margin: 8px 0; }
+  .event-card .when { color: #888; font-size: 11px; }
+  .event-card .etitle { font-weight: 700; color: #333; font-size: 14px; margin: 1px 0 3px; }
+  .event-card .edesc { color: #555; margin: 4px 0; }
+  .event-card .artist { margin: 7px 0 0; padding-top: 6px; border-top: 1px dashed #eee; }
+  .event-card .artist .aname { font-weight: 600; color: #333; }
+  .event-card .artist .ablurb { color: #666; font-size: 12px; }
+  .unverified { color: #b8860b; font-size: 11px; }
   #controls {
-    height: 60px; display: flex; align-items: center; gap: 10px;
-    padding: 0 16px; background: #fff; border-bottom: 1px solid #ddd;
-    flex-wrap: nowrap; overflow-x: auto;
+    display: flex; align-items: center; gap: 10px; row-gap: 6px;
+    padding: 8px 16px; background: #fff; border-bottom: 1px solid #ddd;
+    flex-wrap: wrap;
   }
   #controls h1 { font-size: 15px; font-weight: 700; color: #e94560; margin-right: 12px; white-space: nowrap; }
   .sep { width: 1px; height: 28px; background: #ddd; flex-shrink: 0; }
@@ -44,6 +86,26 @@
   .leaflet-popup-content .res-link:hover { text-decoration: underline; }
   .leaflet-popup-content .datetime { color: #666; margin: 4px 0; }
   .leaflet-popup-content .desc { max-height: 200px; overflow-y: auto; white-space: pre-wrap; margin-top: 6px; color: #444; }
+  .leaflet-popup-content .venue a { color: #e94560; text-decoration: none; }
+  .leaflet-popup-content .venue a:hover { text-decoration: underline; }
+  .genre-chip {
+    display: inline-block; padding: 1px 7px; margin: 2px 3px 2px 0; border-radius: 10px;
+    background: #f3e8ff; color: #7c3aed; font-size: 11px; font-weight: 600;
+  }
+  .event-list { margin-top: 8px; max-height: 220px; overflow-y: auto; }
+  .event-row { padding: 5px 0; border-top: 1px solid #eee; }
+  .event-row .when { color: #888; font-size: 11px; }
+  .event-row .title { color: #333; }
+  #genre-bar { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  #genre-bar button { padding: 3px 10px; border-radius: 12px; font-size: 11px; }
+  #tba-panel {
+    position: absolute; bottom: 24px; left: 10px; z-index: 1000;
+    background: rgba(255,255,255,0.95); border: 1px solid #ddd; border-radius: 8px;
+    padding: 10px 12px; max-width: 320px; max-height: 40vh; overflow-y: auto;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15); font-size: 12px;
+  }
+  #tba-panel h2 { font-size: 12px; color: #e94560; margin-bottom: 4px; }
+  #tba-panel .event-row .where { color: #7c3aed; font-size: 11px; }
   .marker-cluster-small, .marker-cluster-medium, .marker-cluster-large {
     background: rgba(233,69,96,0.2) !important;
   }
@@ -54,9 +116,7 @@
 </head>
 <body>
 <div id="controls">
-  <h1>🎵 Experimental Music Map</h1>
-  <button id="btn-berlin" class="active" onclick="switchCity('berlin')">Berlin</button>
-  <button id="btn-paris" onclick="switchCity('paris')">Paris</button>
+  <h1>🎵 Berlin Experimental Music Map</h1>
   <div class="sep"></div>
   <div style="display:flex;align-items:center;gap:6px;">
     <span style="font-size:11px;color:#666;">From</span>
@@ -64,30 +124,37 @@
     <span style="font-size:11px;color:#666;">To</span>
     <input type="date" id="date-to" onchange="applyRange()">
     <button id="btn-trip" onclick="setTrip()" title="Jump to my July trip window">✈️ My trip</button>
+    <button id="btn-weekend" onclick="setWeekend()" title="This Friday through Sunday">📅 This weekend</button>
   </div>
+  <div class="sep" id="genre-sep"></div>
+  <div id="genre-bar"></div>
   <div class="sep"></div>
   <button id="btn-resources" onclick="toggleResources()">🔮 Venues & Resources</button>
   <div class="sep"></div>
   <div id="legend"><span>Soonest</span><div class="bar"></div><span>Latest</span></div>
   <span id="count"></span>
 </div>
-<div id="map"></div>
+<div id="main">
+  <div id="map">
+    <div id="tba-panel" style="display:none;"></div>
+  </div>
+  <aside id="detail"><div id="detail-inner"></div></aside>
+</div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="berlin-data.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
-const CITIES = {
-  berlin: { lat: 52.52, lng: 13.405, zoom: 12, file: 'events.json' },
-  paris:  { lat: 48.8566, lng: 2.3522, zoom: 12, file: 'events_paris.json' }
-};
+const BERLIN = { lat: 52.52, lng: 13.405, zoom: 12 }; // data: berlin-data.js (script tag)
 
 // Trip window — defaults the date range on load. Update when plans change.
-const TRIP = { start: '2026-07-01', end: '2026-07-31' };
+const TRIP = { start: '2026-07-09', end: '2026-07-26' };
 
-let currentCity = 'berlin';
-let allEvents = [];
+let genreFilter = 'all';
+let berlinVenues = [];   // venues with joined events
+let berlinTBA = [];      // events whose venue couldn't be placed
 
-const map = L.map('map').setView([CITIES.berlin.lat, CITIES.berlin.lng], 12);
+const map = L.map('map').setView([BERLIN.lat, BERLIN.lng], BERLIN.zoom);
 L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
   maxZoom: 19
@@ -104,6 +171,9 @@ let markers = L.markerClusterGroup({
 });
 map.addLayer(markers);
 
+// Clicking empty map closes the detail panel
+map.on('click', () => { if (selectedId) closeDetail(); });
+
 // t: 0 = soonest (yellow), 1 = furthest (green)
 function gradientColor(t) {
   const c = Math.max(0, Math.min(1, t));
@@ -113,13 +183,15 @@ function gradientColor(t) {
   return `rgb(${r},${g},${b})`;
 }
 
-function makeIcon(color, genre) {
-  const label = genre || '';
+function makeIcon(color, genre, selected) {
+  const label = esc(genre || '');
+  const ring = selected ? 'box-shadow:0 0 0 4px rgba(233,69,96,0.45), 0 0 4px rgba(0,0,0,0.3);' : 'box-shadow:0 0 4px rgba(0,0,0,0.3);';
+  const size = selected ? 16 : 12;
   return L.divIcon({
     className: '',
     html: `<div style="position:relative;display:flex;align-items:center;gap:4px;">
-      <div style="width:12px;height:12px;min-width:12px;background:${color};border:2px solid #fff;border-radius:50%;box-shadow:0 0 4px rgba(0,0,0,0.3);"></div>
-      <span style="font-size:9px;color:#333;white-space:nowrap;text-shadow:0 0 2px #fff,0 0 4px #fff,0 0 6px #fff;font-weight:600;font-family:system-ui;pointer-events:none;">${label}</span>
+      <div style="width:${size}px;height:${size}px;min-width:${size}px;background:${color};border:2px solid #fff;border-radius:50%;${ring}"></div>
+      <span style="font-size:9px;color:#333;white-space:nowrap;text-shadow:0 0 2px #fff,0 0 4px #fff,0 0 6px #fff;font-weight:${selected ? 800 : 600};font-family:system-ui;pointer-events:none;">${label}</span>
     </div>`,
     iconSize: [80, 14], iconAnchor: [6, 7], popupAnchor: [0, -8]
   });
@@ -127,78 +199,190 @@ function makeIcon(color, genre) {
 
 function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
 
-function translateBasicFrench(text) {
-  if (!text || currentCity !== 'paris') return text;
-  
-  const translations = {
-    'avec': 'with', 'dans': 'in', 'pour': 'for', 'sur': 'on', 'par': 'by',
-    'de': 'of', 'du': 'of the', 'des': 'of the', 'le': 'the', 'la': 'the', 'les': 'the',
-    'un': 'a', 'une': 'a', 'et': 'and', 'ou': 'or', 'mais': 'but',
-    'concert': 'concert', 'musique': 'music', 'piano': 'piano', 'guitare': 'guitar',
-    'batterie': 'drums', 'voix': 'voice', 'improvisation': 'improvisation',
-    'expérimental': 'experimental', 'jazz': 'jazz', 'électronique': 'electronic',
-    'gratuit': 'free', 'entrée': 'entry', 'prix': 'price', 'réservation': 'reservation',
-    'salle': 'hall', 'théâtre': 'theater', 'église': 'church', 'centre': 'center',
-    'samedi': 'Saturday', 'dimanche': 'Sunday', 'lundi': 'Monday', 'mardi': 'Tuesday',
-    'mercredi': 'Wednesday', 'jeudi': 'Thursday', 'vendredi': 'Friday'
-  };
-  
-  let translated = text;
-  Object.entries(translations).forEach(([fr, en]) => {
-    const regex = new RegExp('\\b' + fr + '\\b', 'gi');
-    translated = translated.replace(regex, en);
+// --- Berlin: venues + events joined by venue_id ---
+
+function buildBerlin() {
+  if (!window.BERLIN_DATA) return false;
+  const byId = {}, byName = {};
+  BERLIN_DATA.venues.forEach(v => { byId[v.id] = Object.assign({}, v, {events: []}); });
+  // One-off venues geocoded by name (see geocode_venues.py)
+  (BERLIN_DATA.fallback_venues || []).forEach(f => {
+    byName[f.name] = { id: 'oneoff:' + f.name, name: f.name, neighborhood: '',
+      genre: [], url: null, lat: f.lat, lon: f.lon, events: [], oneOff: true };
   });
-  
-  return translated;
-}
-
-function extractImageFromDesc(desc) {
-  if (!desc) return null;
-  // Look for image URLs in description
-  const imgMatch = desc.match(/(https?:\/\/[^\s]+\.(?:jpg|jpeg|png|gif|webp))/i);
-  return imgMatch ? imgMatch[1] : null;
-}
-
-function makePopup(e) {
-  const imgUrl = extractImageFromDesc(e.description);
-  const imgHtml = imgUrl ? `<img src="${imgUrl}" style="max-width:200px;max-height:120px;object-fit:cover;border-radius:4px;margin:8px 0;" onerror="this.style.display='none'">` : '';
-  
-  const translatedDesc = translateBasicFrench(e.description || '');
-  const translatedVenue = translateBasicFrench(e.venue || '');
-  
-  return `<div class="venue">${esc(translatedVenue)}</div>
-<div class="datetime">${esc(e.day)} ${esc(e.date)} · ${esc(e.time)}${e.genre ? ' · <span style="color:#e94560">'+esc(e.genre)+'</span>' : ''}</div>
-<div style="color:#888;font-size:12px">${esc(e.address)}</div>
-${imgHtml}
-<div class="desc">${esc(translatedDesc)}</div>`;
-}
-
-function showEvents(events) {
-  markers.clearLayers();
-  const sortedDates = events.filter(e => e.date && e.lat && e.lng).map(e => e.date).sort();
-  const dateRank = {};
-  sortedDates.forEach((d, i) => { if (!(d in dateRank)) dateRank[d] = i; });
-  const maxRank = sortedDates.length - 1 || 1;
-  events.forEach(e => {
-    if (e.lat && e.lng) {
-      const t = (dateRank[e.date] || 0) / maxRank;
-      const color = gradientColor(t);
-      const m = L.marker([e.lat, e.lng], {icon: makeIcon(color, e.genre)}).bindPopup(makePopup(e), {maxWidth: 350});
-      markers.addLayer(m);
-    }
+  berlinTBA = [];
+  BERLIN_DATA.events.forEach(e => {
+    if (e.venue_id && byId[e.venue_id]) byId[e.venue_id].events.push(e);
+    else if (e.venue_name && byName[e.venue_name]) byName[e.venue_name].events.push(e);
+    else berlinTBA.push(e);
   });
-  document.getElementById('count').textContent = `${events.filter(e=>e.lat&&e.lng).length} / ${events.length} events mapped`;
+  berlinVenues = Object.values(byId).concat(Object.values(byName));
+  berlinVenues.forEach(v => v.events.sort((a,b) => (a.date + (a.time||'')).localeCompare(b.date + (b.time||''))));
+  return true;
 }
 
-function getFiltered() {
+function eventMatches(e) {
   const from = document.getElementById('date-from').value;
   const to = document.getElementById('date-to').value;
-  return allEvents.filter(e =>
-    (!from || e.date >= from) && (!to || e.date <= to));
+  return (!from || e.date >= from) && (!to || e.date <= to)
+      && (genreFilter === 'all' || e.genre === genreFilter);
 }
 
+function fmtDate(iso) {
+  const d = new Date(iso + 'T12:00:00');
+  return d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+}
+
+// --- Detail panel (split view) ---
+
+let selectedId = null;   // venue id, or 'tba:<index>' for a TBA event
+
+function venueDetails(v) { return (BERLIN_DATA.venue_details || {})[v.id] || {}; }
+function eventDetails(e) { return (BERLIN_DATA.event_details || {})[e.date + '|' + e.title] || {}; }
+
+function linkPills(links, cls) {
+  return (links || []).map(l =>
+    `<a class="link-pill ${cls || ''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
+}
+
+function eventCard(e) {
+  const d = eventDetails(e);
+  const artists = (d.artists || []).map(a => `<div class="artist">
+    <span class="aname">${esc(a.name)}</span>${a.blurb ? ` — <span class="ablurb">${esc(a.blurb)}</span>` : ''}
+    <div>${linkPills(a.links, 'music')}</div></div>`).join('');
+  return `<div class="event-card">
+    <div class="when">${esc(fmtDate(e.date))}${e.time ? ' · ' + esc(e.time) : ''}${e.genre ? ' · <span class="genre-chip">' + esc(e.genre) + '</span>' : ''}</div>
+    <div class="etitle">${esc(e.title)}</div>
+    ${d.description ? `<div class="edesc">${esc(d.description)}</div>` : ''}
+    ${d.event_url ? `<a class="link-pill" href="${esc(d.event_url)}" target="_blank" rel="noopener">event page ↗</a>` : ''}
+    ${artists}
+  </div>`;
+}
+
+function renderDetail(v, evs) {
+  const d = venueDetails(v);
+  const name = v.url
+    ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.name)} ↗</a>` : esc(v.name);
+  const photos = (d.photos || []).map(p =>
+    `<img src="${esc(p)}" alt="${esc(v.name)}" loading="lazy" onerror="this.remove()">`).join('');
+  const review = d.review ? `<blockquote>“${esc(d.review.text)}”<span class="src">— ${esc(d.review.source)}</span></blockquote>` : '';
+  document.getElementById('detail-inner').innerHTML = `
+    <button class="close-btn" onclick="closeDetail()" title="Close">✕</button>
+    <h2>${name}</h2>
+    <div class="sub">${esc([v.address, v.neighborhood].filter(Boolean).join(' · '))}</div>
+    <div>${(v.genre || []).map(g => `<span class="genre-chip">${esc(g)}</span>`).join('')}</div>
+    ${photos ? `<div class="photos">${photos}</div>` : ''}
+    ${d.description ? `<div class="vdesc">${esc(d.description)}</div>` : ''}
+    ${review}
+    ${d.links ? `<div>${linkPills(d.links)}</div>` : ''}
+    <h3>${evs.length === 1 ? 'Event' : evs.length + ' Events'}</h3>
+    ${evs.map(eventCard).join('')}`;
+  document.getElementById('detail').classList.add('open');
+  setTimeout(() => map.invalidateSize(), 280);
+}
+
+function renderTBADetail(e) {
+  const d = eventDetails(e);
+  const artists = (d.artists || []).map(a => `<div class="artist">
+    <span class="aname">${esc(a.name)}</span>${a.blurb ? ` — <span class="ablurb">${esc(a.blurb)}</span>` : ''}
+    <div>${linkPills(a.links, 'music')}</div></div>`).join('');
+  document.getElementById('detail-inner').innerHTML = `
+    <button class="close-btn" onclick="closeDetail()" title="Close">✕</button>
+    <h2>${esc(e.title)}</h2>
+    <div class="sub">${esc(fmtDate(e.date))}${e.time ? ' · ' + esc(e.time) : ''} · ${esc(e.venue_name || 'venue TBA')}
+      <span class="unverified">— location not yet announced</span></div>
+    <div>${e.genre ? `<span class="genre-chip">${esc(e.genre)}</span>` : ''}</div>
+    ${d.description ? `<div class="vdesc">${esc(d.description)}</div>` : ''}
+    ${d.event_url ? `<a class="link-pill" href="${esc(d.event_url)}" target="_blank" rel="noopener">event page ↗</a>` : ''}
+    ${artists}`;
+  document.getElementById('detail').classList.add('open');
+  setTimeout(() => map.invalidateSize(), 280);
+}
+
+function selectVenue(id) {
+  selectedId = id;
+  showBerlin();
+}
+
+function selectTBA(i) {
+  const tba = berlinTBA.filter(eventMatches);
+  if (!tba[i]) return;
+  selectedId = 'tba:' + i;
+  renderTBADetail(tba[i]);
+  showBerlin();
+}
+
+function closeDetail() {
+  selectedId = null;
+  document.getElementById('detail').classList.remove('open');
+  setTimeout(() => map.invalidateSize(), 280);
+  showBerlin();
+}
+
+function showBerlin() {
+  markers.clearLayers();
+  const visible = berlinVenues
+    .map(v => ({ v, evs: v.events.filter(eventMatches) }))
+    .filter(x => x.evs.length && x.v.lat && x.v.lon);
+  // Color each pin by its soonest event, yellow (soonest) -> green (latest)
+  const dates = visible.map(x => x.evs[0].date).sort();
+  const rank = {}; dates.forEach((d, i) => { if (!(d in rank)) rank[d] = i; });
+  const maxRank = Math.max(dates.length - 1, 1);
+  let nEvents = 0;
+  let selectedVisible = false;
+  visible.forEach(({v, evs}) => {
+    nEvents += evs.length;
+    const isSel = v.id === selectedId;
+    if (isSel) { selectedVisible = true; renderDetail(v, evs); }
+    const color = gradientColor((rank[evs[0].date] || 0) / maxRank);
+    const m = L.marker([v.lat, v.lon], {icon: makeIcon(color, v.name, isSel)})
+      .on('click', () => selectVenue(v.id));
+    markers.addLayer(m);
+  });
+  // Selected venue filtered away -> close the panel (unless a TBA event is selected)
+  if (selectedId && !selectedVisible && !String(selectedId).startsWith('tba:')) {
+    selectedId = null;
+    document.getElementById('detail').classList.remove('open');
+    setTimeout(() => map.invalidateSize(), 280);
+  }
+  const tba = berlinTBA.filter(eventMatches);
+  showTBAPanel(tba);
+  document.getElementById('count').textContent =
+    `${nEvents} events at ${visible.length} venues` + (tba.length ? ` · ${tba.length} TBA` : '');
+}
+
+function showTBAPanel(tba) {
+  const panel = document.getElementById('tba-panel');
+  if (!tba.length) { panel.style.display = 'none'; return; }
+  panel.style.display = 'block';
+  panel.innerHTML = '<h2>📍 Location TBA</h2>' + tba.map((e, i) => `<div class="event-row" style="cursor:pointer" onclick="selectTBA(${i})">
+    <div class="when">${esc(fmtDate(e.date))}${e.time ? ' · ' + esc(e.time) : ''}</div>
+    <div class="title">${esc(e.title)}</div>
+    <div class="where">${esc(e.venue_name || 'venue not announced')}</div></div>`).join('');
+}
+
+function renderGenreBar() {
+  const bar = document.getElementById('genre-bar');
+  const sep = document.getElementById('genre-sep');
+  if (!window.BERLIN_DATA) {
+    bar.style.display = 'none'; sep.style.display = 'none'; return;
+  }
+  bar.style.display = 'flex'; sep.style.display = 'block';
+  const genres = ['all'].concat([...new Set(BERLIN_DATA.events.map(e => e.genre).filter(Boolean))].sort());
+  bar.innerHTML = genres.map(g =>
+    `<button class="${g === genreFilter ? 'active' : ''}" onclick="setGenre('${esc(g)}')">${esc(g)}</button>`).join('');
+}
+
+function setGenre(g) {
+  genreFilter = g;
+  renderGenreBar();
+  applyRange();
+}
+
+// --- Filtering ---
+
 function applyRange() {
-  showEvents(getFiltered());
+  showBerlin();
 }
 
 function setTrip() {
@@ -207,19 +391,24 @@ function setTrip() {
   applyRange();
 }
 
-function switchCity(city) {
-  currentCity = city;
-  document.getElementById('btn-berlin').classList.toggle('active', city==='berlin');
-  document.getElementById('btn-paris').classList.toggle('active', city==='paris');
-  const c = CITIES[city];
-  map.setView([c.lat, c.lng], c.zoom);
-  document.getElementById('count').textContent = 'Loading...';
-  fetch(c.file).then(r=>r.json()).then(data => {
-    allEvents = data;
-    applyRange();
-  }).catch(e => {
-    document.getElementById('count').textContent = `Error loading ${c.file} — run scraper first`;
-  });
+function setWeekend() {
+  const now = new Date();
+  const day = now.getDay(); // 0=Sun..6=Sat
+  const fri = new Date(now);
+  fri.setDate(now.getDate() + (day === 0 ? -2 : 5 - day)); // this week's Friday
+  const sun = new Date(fri);
+  sun.setDate(fri.getDate() + 2);
+  const iso = d => d.toLocaleDateString('sv-SE'); // YYYY-MM-DD, local time
+  document.getElementById('date-from').value = iso(fri);
+  document.getElementById('date-to').value = iso(sun);
+  applyRange();
+}
+
+function init() {
+  renderGenreBar();
+  if (buildBerlin()) applyRange();
+  else document.getElementById('count').textContent =
+    'berlin-data.js missing — run: python3 geocode_venues.py';
 }
 
 // --- Resources layer ---
@@ -282,7 +471,7 @@ loadResources();
 // Initial load — default the date range to the trip window
 document.getElementById('date-from').value = TRIP.start;
 document.getElementById('date-to').value = TRIP.end;
-switchCity('berlin');
+init();
 </script>
 </body>
 </html>

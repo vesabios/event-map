@@ -1,32 +1,49 @@
-Experimental Music Map
-======================
+Berlin Experimental Music Map
+=============================
 
-This is an interactive map showing experimental, improvised, and underground music events in Berlin and Paris.
+Interactive map of experimental, improvised, and underground music events in Berlin.
 
 Live: https://vesabios.github.io/event-map/
 
 Files:
-- index.html - Landing page (redirects to map.html)
-- map.html - Main interactive map
-- scrape_berlin.py - Scrapes echtzeitmusik.de into events.json (re-run to refresh)
-- generate_ics.py - Builds .ics calendar files from the event JSON
-- events.json - Berlin events data
-- events_paris.json - Paris events data
+- index.html          - Landing page (redirects to map.html)
+- map.html            - Main interactive map (single-file Leaflet + vanilla JS)
+- berlin-venues.json  - 30 venues (source of truth; lat/lon geocoded via Nominatim)
+- berlin-events.json  - Events Jul 9-26 2026, joined to venues by venue_id
+- berlin-venue-details.json - Enrichment per venue: description, review quote,
+                        links, photo URLs (researched from venue sites/press)
+- berlin-event-details.json - Enrichment per event ("date|title" keys): event
+                        description, event page URL, artists with blurbs + music links
+- berlin-fallback-venues.json - Geocoded one-off venues referenced by name only
+- berlin-data.js      - GENERATED from all of the above by geocode_venues.py; this
+                        is what map.html actually loads (via <script> tag, so the
+                        map works when opened directly from file:// - no server needed)
+- geocode_venues.py   - Geocodes venue addresses via Nominatim, writes lat/lon back
+                        into berlin-venues.json, and regenerates berlin-data.js.
+                        Use --data-only to rebuild berlin-data.js without geocoding.
+- resources_berlin.json - "Venues & Resources" overlay layer (loaded via fetch;
+                        this one layer needs a local server to appear)
+- scrape_berlin.py    - Legacy scraper for echtzeitmusik.de (events.json)
+- generate_ics.py     - Builds .ics calendar files from event JSON
+
+Running locally:
+- Just open map.html - the event map works from file://.
+- For the Venues & Resources overlay, serve the folder:
+    python3 -m http.server 8741   ->  http://localhost:8741/map.html
+
+Editing data:
+1. Edit berlin-events.json / berlin-venues.json (and optionally the *-details.json)
+2. Run: python3 geocode_venues.py --data-only   (rebuilds berlin-data.js instantly)
+   Run without --data-only to re-geocode addresses too (~1s/venue, Nominatim limit)
 
 Features:
-- Toggle between Berlin and Paris
-- From/To date range filter, with a "My trip" preset (see TRIP in map.html)
-- Color-coded events by date (yellow=soon, green=distant)
-- Venues & Resources layer for Berlin
-- Basic French translation for Paris events
-- Image support in popups
+- One pin per venue; clicking splits the view: map left, detail panel right
+- Detail panel: venue description, press/review quote, photos, links, and per
+  event: description, event page, artist blurbs with Bandcamp/SoundCloud links
+- Genre filter (improv, experimental, sound-art, ...) and From/To date range
+- "My trip" preset (TRIP const in map.html) and "This weekend" preset
+- Pins color-coded by soonest event (yellow = soonest, green = latest)
+- Events with no announced venue appear in a "Location TBA" panel (clickable)
+- Venues & Resources overlay for Berlin
 
-Refreshing the data:
-- Berlin:  python scrape_berlin.py   (then: python generate_ics.py for the .ics)
-- Geocoding reuses existing coordinates as a cache; only new venues hit Nominatim.
-
-Data Sources:
-- Berlin: echtzeitmusik.de
-- Paris: agenda-informe.com
-
-Built with Leaflet.js, OpenStreetMap, and Nominatim geocoding.
+Built with Leaflet.js, OpenStreetMap/CARTO tiles, and Nominatim geocoding.

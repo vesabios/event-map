@@ -1,0 +1,391 @@
+{
+  "_comment": "Berlin chamber/experimental music venues. address fields are geocoder-ready. neighborhood + genre useful for map filtering. Compiled 2026-07-09.",
+  "venues": [
+    {
+      "id": "km28",
+      "name": "KM28",
+      "address": "Karl-Marx-Str. 28, 12043 Berlin",
+      "neighborhood": "Neukölln",
+      "genre": [
+        "experimental",
+        "improv"
+      ],
+      "url": "https://km28.de",
+      "lat": 52.484384,
+      "lon": 13.428278
+    },
+    {
+      "id": "sowieso",
+      "name": "sowieso",
+      "address": "Weisestr. 24, 12049 Berlin",
+      "neighborhood": "Neukölln",
+      "genre": [
+        "free-jazz",
+        "improv"
+      ],
+      "url": "https://sowiesoberlin.com",
+      "lat": 52.475385,
+      "lon": 13.424356
+    },
+    {
+      "id": "donau115",
+      "name": "donau115",
+      "address": "Donaustr. 115, 12043 Berlin",
+      "neighborhood": "Neukölln",
+      "genre": [
+        "jazz"
+      ],
+      "url": "https://donau115.de",
+      "lat": 52.483531,
+      "lon": 13.433544
+    },
+    {
+      "id": "spektrum",
+      "name": "SPEKTRUM",
+      "address": "Bürknerstr. 12, 12047 Berlin",
+      "neighborhood": "Neukölln",
+      "genre": [
+        "sound-art",
+        "electronic"
+      ],
+      "url": "https://spektrumberlin.org",
+      "lat": 52.493144,
+      "lon": 13.422985,
+      "note": "Closed March 2019; kept for archive/reference."
+    },
+    {
+      "id": "arkaoda",
+      "name": "Arkaoda",
+      "address": "Karl-Marx-Platz 16, 12043 Berlin",
+      "neighborhood": "Neukölln",
+      "genre": [
+        "experimental",
+        "electronic"
+      ],
+      "url": "https://berlin.arkaoda.com",
+      "lat": 52.473885,
+      "lon": 13.442569
+    },
+    {
+      "id": "morphine",
+      "name": "Morphine Raum",
+      "address": "Köpenicker Str. 147, 10997 Berlin",
+      "neighborhood": "Kreuzberg",
+      "genre": [
+        "experimental",
+        "electronic"
+      ],
+      "url": "https://morphinerecords.com/events",
+      "lat": 52.506436,
+      "lon": 13.429106
+    },
+    {
+      "id": "exploratorium",
+      "name": "exploratorium berlin",
+      "address": "Zossener Str. 24, 10961 Berlin",
+      "neighborhood": "Kreuzberg",
+      "genre": [
+        "improv"
+      ],
+      "url": "https://exploratorium-berlin.de",
+      "lat": 52.489728,
+      "lon": 13.39336
+    },
+    {
+      "id": "kotti-shop",
+      "name": "Kotti-Shop",
+      "address": "Adalbertstr. 4, 10999 Berlin",
+      "neighborhood": "Kreuzberg",
+      "genre": [
+        "experimental"
+      ],
+      "url": "",
+      "lat": 52.499728,
+      "lon": 13.419305
+    },
+    {
+      "id": "westgermany",
+      "name": "WestGermany",
+      "address": "Skalitzer Str. 133, 10999 Berlin",
+      "neighborhood": "Kreuzberg",
+      "genre": [
+        "experimental"
+      ],
+      "url": "https://westgermany.org",
+      "lat": 52.49979,
+      "lon": 13.420125
+    },
+    {
+      "id": "silent-green",
+      "name": "silent green",
+      "address": "Gerichtstr. 35, 13347 Berlin",
+      "neighborhood": "Wedding",
+      "genre": [
+        "experimental",
+        "new-music",
+        "electronic"
+      ],
+      "url": "https://silent-green.net",
+      "lat": 52.545685,
+      "lon": 13.36649
+    },
+    {
+      "id": "echo-buecher",
+      "name": "Echo Bücher",
+      "address": "Grüntaler Str. 9, 13359 Berlin",
+      "neighborhood": "Wedding",
+      "genre": [
+        "contemporary",
+        "sound-art"
+      ],
+      "url": "https://echobuecher.com",
+      "lat": 52.551932,
+      "lon": 13.38666
+    },
+    {
+      "id": "richten25",
+      "name": "Richten25",
+      "address": "Gerichtstr. 25, 13347 Berlin",
+      "neighborhood": "Wedding",
+      "genre": [
+        "experimental"
+      ],
+      "url": "https://richten25.de",
+      "lat": 52.544371,
+      "lon": 13.371938
+    },
+    {
+      "id": "ausland",
+      "name": "ausland",
+      "address": "Lychener Str. 60, 10437 Berlin",
+      "neighborhood": "Prenzlauer Berg",
+      "genre": [
+        "experimental",
+        "improv"
+      ],
+      "url": "https://ausland.berlin",
+      "lat": 52.544839,
+      "lon": 13.419479
+    },
+    {
+      "id": "errant-sound",
+      "name": "Errant Sound",
+      "address": "Kollwitzstr. 97, 10435 Berlin",
+      "neighborhood": "Prenzlauer Berg",
+      "genre": [
+        "sound-art"
+      ],
+      "url": "http://www.errantbodies.org",
+      "lat": 52.53909,
+      "lon": 13.420786
+    },
+    {
+      "id": "panda",
+      "name": "Panda platforma",
+      "address": "Knaackstr. 97, 10435 Berlin",
+      "neighborhood": "Prenzlauer Berg",
+      "genre": [
+        "experimental"
+      ],
+      "url": "https://panda-platforma.berlin",
+      "lat": 52.540292,
+      "lon": 13.414078
+    },
+    {
+      "id": "labor-sonor",
+      "name": "Labor Sonor @ KuLe",
+      "address": "Auguststr. 10, 10117 Berlin",
+      "neighborhood": "Mitte",
+      "genre": [
+        "echtzeit",
+        "improv"
+      ],
+      "url": "http://laborsonor.de",
+      "lat": 52.526387,
+      "lon": 13.394144
+    },
+    {
+      "id": "hosek",
+      "name": "Hošek Contemporary",
+      "address": "Fischerinsel 3, 10179 Berlin",
+      "neighborhood": "Mitte",
+      "genre": [
+        "improv",
+        "experimental"
+      ],
+      "url": "",
+      "lat": 52.513366,
+      "lon": 13.409789
+    },
+    {
+      "id": "st-elisabeth",
+      "name": "St. Elisabeth-Kirche",
+      "address": "Invalidenstr. 3, 10115 Berlin",
+      "neighborhood": "Mitte",
+      "genre": [
+        "new-music",
+        "sound-art",
+        "music-theatre"
+      ],
+      "url": "",
+      "lat": 52.533099,
+      "lon": 13.397203
+    },
+    {
+      "id": "boulez-saal",
+      "name": "Pierre Boulez Saal",
+      "address": "Französische Str. 33d, 10117 Berlin",
+      "neighborhood": "Mitte",
+      "genre": [
+        "chamber",
+        "classical"
+      ],
+      "url": "https://boulezsaal.de",
+      "lat": 52.515436,
+      "lon": 13.396367
+    },
+    {
+      "id": "konzerthaus",
+      "name": "Konzerthaus Berlin",
+      "address": "Gendarmenmarkt 2, 10117 Berlin",
+      "neighborhood": "Mitte",
+      "genre": [
+        "chamber",
+        "classical"
+      ],
+      "url": "https://konzerthaus.de",
+      "lat": 52.512705,
+      "lon": 13.392064
+    },
+    {
+      "id": "radialsystem",
+      "name": "Radialsystem",
+      "address": "Holzmarktstr. 33, 10243 Berlin",
+      "neighborhood": "Friedrichshain",
+      "genre": [
+        "new-music",
+        "experimental",
+        "dance"
+      ],
+      "url": "https://radialsystem.de",
+      "lat": 52.510367,
+      "lon": 13.42862
+    },
+    {
+      "id": "galilaeakirche",
+      "name": "Galiläakirche",
+      "address": "Rigaer Str. 9-10, 10247 Berlin",
+      "neighborhood": "Friedrichshain",
+      "genre": [
+        "experimental",
+        "sound-art"
+      ],
+      "url": "https://galilaea-kirche.de",
+      "lat": 52.517796,
+      "lon": 13.456325
+    },
+    {
+      "id": "zwingli",
+      "name": "Kultur-Raum Zwingli-Kirche",
+      "address": "Rudolfstr. 14, 10245 Berlin",
+      "neighborhood": "Friedrichshain",
+      "genre": [
+        "experimental"
+      ],
+      "url": "https://kulturraum-zwinglikirche.de",
+      "lat": 52.503568,
+      "lon": 13.454805
+    },
+    {
+      "id": "musikbrauerei",
+      "name": "Musikbrauerei",
+      "address": "Greifswalder Str. 23a, 10405 Berlin",
+      "neighborhood": "Prenzlauer Berg",
+      "genre": [
+        "new-music",
+        "experimental"
+      ],
+      "url": "https://musikbrauerei.com",
+      "lat": 52.530654,
+      "lon": 13.428667
+    },
+    {
+      "id": "kuehlspot",
+      "name": "Kühlspot Social Club",
+      "address": "Lehderstr. 24, 13086 Berlin",
+      "neighborhood": "Weissensee",
+      "genre": [
+        "improv",
+        "experimental"
+      ],
+      "url": "https://kuehlspot.com",
+      "lat": 52.549391,
+      "lon": 13.441925
+    },
+    {
+      "id": "adk-hanseatenweg",
+      "name": "Akademie der Künste (Hanseatenweg)",
+      "address": "Hanseatenweg 10, 10557 Berlin",
+      "neighborhood": "Tiergarten",
+      "genre": [
+        "new-music"
+      ],
+      "url": "https://adk.de",
+      "lat": 52.518327,
+      "lon": 13.346841
+    },
+    {
+      "id": "pas",
+      "name": "PAS",
+      "address": "Kaiserin-Augusta-Allee 101, 10553 Berlin",
+      "neighborhood": "Moabit",
+      "genre": [
+        "experimental"
+      ],
+      "url": "https://pas-berlin.org",
+      "lat": 52.524999,
+      "lon": 13.319828,
+      "note": "Relocated from Rathenower Str. 22; address confirmed via pas-berlin.org impressum 2026-07-09."
+    },
+    {
+      "id": "philharmonie",
+      "name": "Philharmonie / Kammermusiksaal",
+      "address": "Herbert-von-Karajan-Str. 1, 10785 Berlin",
+      "neighborhood": "Tiergarten",
+      "genre": [
+        "chamber",
+        "classical"
+      ],
+      "url": "https://berliner-philharmoniker.de",
+      "lat": 52.509989,
+      "lon": 13.369606
+    },
+    {
+      "id": "halle-tanzbuehne",
+      "name": "HALLE Tanzbühne Berlin",
+      "address": "Eberswalder Str. 10, 10437 Berlin",
+      "neighborhood": "Prenzlauer Berg",
+      "genre": [
+        "new-music",
+        "dance"
+      ],
+      "url": "",
+      "lat": 52.541028,
+      "lon": 13.407486
+    },
+    {
+      "id": "floating-university",
+      "name": "Floating University Berlin",
+      "address": "Lilienthalstr. 32, 10965 Berlin",
+      "neighborhood": "Kreuzberg",
+      "genre": [
+        "experimental",
+        "sound-art"
+      ],
+      "url": "https://floating-berlin.org",
+      "lat": 52.484073,
+      "lon": 13.405583
+    }
+  ],
+  "_geocoding": "Geocoded via Nominatim on 2026-07-09; exact coordinates. All addresses resolved. richten25 address corrected to Gerichtstr. 25 (was Richardstr. 25) per venue site/socials, re-geocoded 2026-07-09."
+}

@@ -1,0 +1,292 @@
+{
+  "_comment": "Events Jul 9-26 2026, sourced from field-notes.berlin. venue_id keys to berlin-venues.json (some venues TBA/one-off carry venue_name only). VERIFY before attending; small venues change plans. Compiled 2026-07-09. Kiezsalon venue resolved to AdK Pariser Platz via digitalinberlin.de event pages, 2026-07-09.",
+  "events": [
+    {
+      "date": "2026-07-09",
+      "time": "17:00",
+      "venue_id": "radialsystem",
+      "title": "Heroines of Sound Festival — Sound Art",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-09",
+      "time": "20:00",
+      "venue_id": "radialsystem",
+      "title": "Heroines of Sound Festival — Day 1",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-09",
+      "time": "19:00",
+      "venue_id": null,
+      "venue_name": "Künstlerhaus Bethanien",
+      "title": "Forms of access: tactile sound, listening, live audio description",
+      "genre": "sound-art"
+    },
+    {
+      "date": "2026-07-09",
+      "time": "20:00",
+      "venue_id": "morphine",
+      "title": "Contagious Concert Series: Partners in Crime IV",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-09",
+      "time": "20:00",
+      "venue_id": null,
+      "venue_name": "Emmaus-Kirche",
+      "title": "Isabel Anders & Julia Biłat (improvisation)",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-09",
+      "time": "20:30",
+      "venue_id": "kuehlspot",
+      "title": "Grundy/Hackel/Spinks & Lin/Chou/Baskind",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "17:00",
+      "venue_id": "radialsystem",
+      "title": "Heroines of Sound Festival — Day 2",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "19:00",
+      "venue_id": "st-elisabeth",
+      "title": "Novoflot: Die 5. Jahreszeit #4 — NO NAME (GOD)",
+      "genre": "music-theatre"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "19:00",
+      "venue_id": "silent-green",
+      "title": "THE LETTING GO — Book Launch",
+      "genre": "sound-art"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "20:00",
+      "venue_id": "silent-green",
+      "title": "Samba Jean-Baptiste + Static Cleaner Lost Reward",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "20:00",
+      "venue_id": null,
+      "venue_name": "Kapelle Dorotheenstädtischer Friedhof II",
+      "title": "Cemetery Chapel Concerts",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "20:30",
+      "venue_id": "sowieso",
+      "title": "Suara Beruang (classical gamelan)",
+      "genre": "traditional"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "20:30",
+      "venue_id": "kuehlspot",
+      "title": "INTERPLAY",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-11",
+      "time": "17:00",
+      "venue_id": "radialsystem",
+      "title": "Heroines of Sound Festival — Day 3",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-11",
+      "time": "19:00",
+      "venue_id": "st-elisabeth",
+      "title": "Novoflot: NO NAME (GOD)",
+      "genre": "music-theatre"
+    },
+    {
+      "date": "2026-07-11",
+      "time": "20:00",
+      "venue_id": "morphine",
+      "title": "Contagious: Partners in Crime IV",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-11",
+      "time": "20:30",
+      "venue_id": "kotti-shop",
+      "title": "Sentimental Punk #81: Elena Kakaliagou & Marta Zapparoli",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-12",
+      "time": "19:00",
+      "venue_id": "st-elisabeth",
+      "title": "Novoflot: NO NAME (GOD)",
+      "genre": "music-theatre"
+    },
+    {
+      "date": "2026-07-12",
+      "time": "20:30",
+      "venue_id": "kuehlspot",
+      "title": "Rupp (solo) & Owczarek/Griener",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-14",
+      "time": "20:00",
+      "venue_id": "silent-green",
+      "title": "Open Lab #6: Gregory Pearce + gega.fisk",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-15",
+      "time": "19:00",
+      "venue_id": "hosek",
+      "title": "Improvised and Experimental No. 286",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-15",
+      "time": "20:30",
+      "venue_id": "halle-tanzbuehne",
+      "title": "»in den wind geschriebenes«",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-16",
+      "time": "20:00",
+      "venue_id": null,
+      "venue_name": "Akademie der Künste (Pariser Platz)",
+      "title": "Kiezsalon w/ Francesca Marongiu & Peder Simonsen",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-16",
+      "time": "20:30",
+      "venue_id": "halle-tanzbuehne",
+      "title": "»in den wind geschriebenes«",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-16",
+      "time": "20:30",
+      "venue_id": "kuehlspot",
+      "title": "Schwarz | Viner | Rößler",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-17",
+      "time": "20:00",
+      "venue_id": "galilaeakirche",
+      "title": "Yaybahar by Görkem Şen",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-17",
+      "time": "20:00",
+      "venue_id": null,
+      "venue_name": "Akademie der Künste (Pariser Platz)",
+      "title": "Kiezsalon w/ Sarah Neufeld & Elif Gülin Soğuksu",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-17",
+      "time": "20:30",
+      "venue_id": "st-elisabeth",
+      "title": "Sleepless World by Boris Randzio",
+      "genre": "sound-art"
+    },
+    {
+      "date": "2026-07-18",
+      "time": "20:00",
+      "venue_id": "adk-hanseatenweg",
+      "title": "Run Time Anomaly",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-18",
+      "time": "20:00",
+      "venue_id": "exploratorium",
+      "title": "Park/Arsava/Nadien",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-18",
+      "time": "20:00",
+      "venue_id": "halle-tanzbuehne",
+      "title": "Songs and Trees (memorial concert)",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-18",
+      "time": "20:00",
+      "venue_id": null,
+      "venue_name": "Akademie der Künste (Pariser Platz)",
+      "title": "Kiezsalon w/ Limpe Fuchs & others",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-18",
+      "time": "20:30",
+      "venue_id": "st-elisabeth",
+      "title": "Sleepless World by Boris Randzio",
+      "genre": "sound-art"
+    },
+    {
+      "date": "2026-07-19",
+      "time": "18:00",
+      "venue_id": "adk-hanseatenweg",
+      "title": "Run Time Anomaly",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-19",
+      "time": "18:00",
+      "venue_id": null,
+      "venue_name": "HfM Hanns Eisler",
+      "title": "klangzeitort: Zoom+Focus",
+      "genre": "new-music"
+    },
+    {
+      "date": "2026-07-19",
+      "time": "20:30",
+      "venue_id": "kuehlspot",
+      "title": "Becket/Filip/Kaluza & Ignaz Schick's Decollage 3",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-21",
+      "time": "20:00",
+      "venue_id": "silent-green",
+      "title": "Open Lab #7: Shu and Frieda + GLTR Mauer",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-22",
+      "time": "19:00",
+      "venue_id": "hosek",
+      "title": "Improvised and Experimental No. 287",
+      "genre": "improv"
+    },
+    {
+      "date": "2026-07-23",
+      "time": "20:00",
+      "venue_id": "silent-green",
+      "title": "Maresz + Del Gesù + The Midnight Audience",
+      "genre": "experimental"
+    },
+    {
+      "date": "2026-07-25",
+      "time": "16:00",
+      "venue_id": "floating-university",
+      "title": "Firefly 2026",
+      "genre": "sound-art"
+    }
+  ]
+}
