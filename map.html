@@ -53,6 +53,22 @@
   .event-card .artist .aname { font-weight: 600; color: #333; }
   .event-card .artist .ablurb { color: #666; font-size: 12px; }
   .unverified { color: #b8860b; font-size: 11px; }
+  .back-btn { display: none; }
+  /* Mobile: detail becomes a full-screen takeover with a back button */
+  @media (max-width: 768px) {
+    #detail {
+      position: fixed; inset: 0; z-index: 2000; width: 100%; flex: none;
+      transform: translateX(100%); transition: transform 0.25s ease;
+      border-left: none;
+    }
+    #detail.open { transform: translateX(0); overflow-y: auto; }
+    #detail .close-btn { display: none; }
+    #detail .back-btn {
+      display: block; position: sticky; top: 0; z-index: 1; width: 100%;
+      padding: 13px 20px; text-align: left; border: none; border-bottom: 1px solid #eee;
+      background: #fff; color: #e94560; font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+  }
   #controls {
     display: flex; align-items: center; gap: 10px; row-gap: 6px;
     padding: 8px 16px; background: #fff; border-bottom: 1px solid #ddd;
@@ -138,7 +154,10 @@
   <div id="map">
     <div id="tba-panel" style="display:none;"></div>
   </div>
-  <aside id="detail"><div id="detail-inner"></div></aside>
+  <aside id="detail">
+    <button class="back-btn" onclick="closeDetail()">← Back to map</button>
+    <div id="detail-inner"></div>
+  </aside>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
